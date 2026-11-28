@@ -1,0 +1,19 @@
+Official Dataset Archive (Figshare): https://figshare.com/articles/RumourEval_2019_data/8845580 (DOI: 10.6084/m9.figshare.8845580)
+
+Hugging Face Dataset Mirror: https://huggingface.co/datasets/strombergnlp/rumoureval_2019
+
+Task Overview & Dataset Paper (Gorrell et al., SemEval-2019):
+
+    ACL Anthology: https://aclanthology.org/S19-2147/
+
+    Direct PDF: https://aclanthology.org/S19-2147.pdf
+
+Official Baseline & Preprocessing Repository (GitHub): https://github.com/kochkinaelena/RumourEval2019
+
+SemEval-2019 Task 7 Competition Archive (CodaLab): https://competitions.codalab.org/competitions/19938
+
+Key Benchmark Papers (for Baseline Comparison):
+
+    Stance Classification (BUT-FIT, Fajcik et al., 2019): https://aclanthology.org/S19-2192/
+
+    Veracity Verification (eventAI, Li et al., 2019): https://aclanthology.org/S19-2148/
