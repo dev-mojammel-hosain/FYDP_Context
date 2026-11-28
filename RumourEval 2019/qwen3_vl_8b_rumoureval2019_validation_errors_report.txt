@@ -1,0 +1,659 @@
+==================================================================================
+   RUMOUREVAL 2019 QWEN3-VL-8B-INSTRUCT: SERIALLY SORTED ERROR ANALYSIS
+==================================================================================
+ group_rank                 error_pair stance_label llm_prediction  Error_Count  Serial_Start  Serial_End  Share_of_Errors (%)
+          1   True_OOC -> Pred_SUPPORT          OOC        SUPPORT           18             1          18                15.13
+          2      True_OOC -> Pred_DENY          OOC           DENY           17            19          35                14.29
+          3      True_DENY -> Pred_OOC         DENY            OOC           16            36          51                13.45
+          4    True_DENY -> Pred_QUERY         DENY          QUERY           12            52          63                10.08
+          5     True_OOC -> Pred_QUERY          OOC          QUERY           12            64          75                10.08
+          6 True_SUPPORT -> Pred_QUERY      SUPPORT          QUERY           11            76          86                 9.24
+          7  True_DENY -> Pred_SUPPORT         DENY        SUPPORT            9            87          95                 7.56
+          8     True_QUERY -> Pred_OOC        QUERY            OOC            8            96         103                 6.72
+          9 True_QUERY -> Pred_SUPPORT        QUERY        SUPPORT            6           104         109                 5.04
+         10  True_SUPPORT -> Pred_DENY      SUPPORT           DENY            5           110         114                 4.20
+         11   True_SUPPORT -> Pred_OOC      SUPPORT            OOC            3           115         117                 2.52
+         12    True_QUERY -> Pred_DENY        QUERY           DENY            2           118         119                 1.68
+==================================================================================
+Total Misclassified Rows : 119 / 292
+Error Analysis CSV       : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/qwen3_vl_8b_rumoureval2019_validation_errors.csv
+Error Analysis TXT       : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/qwen3_vl_8b_rumoureval2019_validation_errors_report.txt
+==================================================================================
+
+[Error #001 | Group #01 (1/18) | True_OOC -> Pred_SUPPORT | ID: 25 (Twitter)]
+Source Post  : Appalled by the attack on Charlie Hebdo in Paris, 10 - probably journalists - now confirmed dead. An attack on free speech everywhere.
+Reply Text   : @Cavelloman1 @mjhsinclair @tnewtondunn @VictoriaPeckham and give true meaning to the hashtag #illridewithyou #charliehebdo.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #002 | Group #01 (2/18) | True_OOC -> Pred_SUPPORT | ID: 65 (Twitter)]
+Source Post  : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text   : “@AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.”
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #003 | Group #01 (3/18) | True_OOC -> Pred_SUPPORT | ID: 85 (Twitter)]
+Source Post  : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text   : @ZachEClark A return to the rise of the Third Reich. And this time US got saddled with the appeaser.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #004 | Group #01 (4/18) | True_OOC -> Pred_SUPPORT | ID: 98 (Twitter)]
+Source Post  : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text   : “@MichaelSkolnik: Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson”
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #005 | Group #01 (5/18) | True_OOC -> Pred_SUPPORT | ID: 108 (Twitter)]
+Source Post  : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text   : @MichaelSkolnik fuck these crooked ass cops all around the world...yea i said it
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #006 | Group #01 (6/18) | True_OOC -> Pred_SUPPORT | ID: 282 (Twitter)]
+Source Post  : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text   : @Reuters  149 lives at the behest of a depressed pilot 
+https://t.co/mpbNeI9Ity
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #007 | Group #01 (7/18) | True_OOC -> Pred_SUPPORT | ID: 283 (Twitter)]
+Source Post  : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text   : “@Reuters: Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/bZFsAWgUBC”
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #008 | Group #01 (8/18) | True_OOC -> Pred_SUPPORT | ID: 439 (Twitter)]
+Source Post  : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text   : @NatShupe LOL...She needs more than Valium to help her out.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #009 | Group #01 (9/18) | True_OOC -> Pred_SUPPORT | ID: 487 (Twitter)]
+Source Post  : Secret Service tells Infowars: Hillary seriously ill; needs special accommodations Tune in 4pm-6pm CST https://t.co/OQtch0Lewb #trump #tcot
+Reply Text   : @RealAlexJones 
+LOL.
+Doin' the #TrumpHump
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #010 | Group #01 (10/18) | True_OOC -> Pred_SUPPORT | ID: 585 (Twitter)]
+Source Post  : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text   : @asamjulian @michelleaukamp @HillaryClinton #HillarysFailingHealth #SickHillary https://t.co/7yEQIQq27W
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #011 | Group #01 (11/18) | True_OOC -> Pred_SUPPORT | ID: 737 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @DefendUrRights @wraithvenge @mitchellvii yesterday, #BasketOfDeplrables was a distraction from #HillarysHealth &amp; emails. Today is opposite.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #012 | Group #01 (12/18) | True_OOC -> Pred_SUPPORT | ID: 821 (Twitter)]
+Source Post  : At the war memorial in. Ottawa. A soldier has been shot. They are giving him treatment now. #breaking http://t.co/cTmlb1LvgG
+Reply Text   : 2nd in 48h :( #terrorism RT @evansolomoncbc: At the war memorial in Ottawa. A soldier has been shot. #breaking http://t.co/uPbZej7rET
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #013 | Group #01 (13/18) | True_OOC -> Pred_SUPPORT | ID: 834 (Twitter)]
+Source Post  : At the war memorial in. Ottawa. A soldier has been shot. They are giving him treatment now. #breaking http://t.co/cTmlb1LvgG
+Reply Text   : “@evansolomoncbc: At the war memorial in Ottawa. A soldier has been shot. They are giving him treatment #breaking” wow.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #014 | Group #01 (14/18) | True_OOC -> Pred_SUPPORT | ID: 862 (Twitter)]
+Source Post  : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text   : Wow "@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/6XLV4cXBSj”
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #015 | Group #01 (15/18) | True_OOC -> Pred_SUPPORT | ID: 974 (Twitter)]
+Source Post  : Ongoing hostage situation in Sydney café. #sydneysiege Major landmarks like the Sydney Opera House evacuated  http://t.co/fmvq54QmTO
+Reply Text   : @GraniteXchange @BBCWorld be scared! TERRRRRORRRRRRRRRRRR!!!!
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #016 | Group #01 (16/18) | True_OOC -> Pred_SUPPORT | ID: 1059 (Twitter)]
+Source Post  : Is it true that some people in America gets jailed for life to stealing witout violence? Why?
+Reply Text   : It can. There is regular theft that is a misdemeanor if it's under $1,000. Higher than that is grand larceny. Then there is robbery which falls into several categories.
+
+As to your question though, there are white-collar crimes like embezzlement, fraud, bribery, racketeering, Ponzi schemes, etc. Depending on the seriousness, the judge, and a myriad of other factors, someone can get life sentences or longer for these kinds of crimes. Some countries punish white-collar crime with death sentences as well.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #017 | Group #01 (17/18) | True_OOC -> Pred_SUPPORT | ID: 1169 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : So basically more immigrants = safer america.
+
+Makes you wonder why trump wants to ban all immigration and build the wall.
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #018 | Group #01 (18/18) | True_OOC -> Pred_SUPPORT | ID: 1403 (Twitter)]
+Source Post  : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text   : It turns out that iodine does decrease in table salt: https://sci-hub.tw/https://doi.org/10.1111/j.1365-2621.2007.01538.x
+
+"The highest iodine losses were recorded in table salt
+storing. Within 150 days of table salt storage at medium
+humidity and limited air access (i.e. in closed jars) iodine
+level decreased by c. 45%."
+Ground Truth : OOC | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #019 | Group #02 (1/17) | True_OOC -> Pred_DENY | ID: 157 (Twitter)]
+Source Post  : Police name the officer who shot #Ferguson teenager #MichaelBrown. Watch: http://t.co/O76WptH1nE 
+http://t.co/R6bxjsY9CZ
+Reply Text   : @CNNVideo @CNN wow!!! Robbery!!! So that is how they justify it. #MichaelBrown
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #020 | Group #02 (2/17) | True_OOC -> Pred_DENY | ID: 215 (Twitter)]
+Source Post  : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text   : @damienramage radio call to passengers: not a priority at all !!
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #021 | Group #02 (3/17) | True_OOC -> Pred_DENY | ID: 357 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper right "SHE" needs help. Yet ur the one who sexually abused her. Right or wrong?
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #022 | Group #02 (4/17) | True_OOC -> Pred_DENY | ID: 407 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you're the one who raped her, you need help, you need help in the form of "rehab"
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #023 | Group #02 (5/17) | True_OOC -> Pred_DENY | ID: 602 (Twitter)]
+Source Post  : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text   : @plewis1956 @PrimMrs @noblefacts @asamjulian No reports out stating SUV made ESPECIALLY low for HC
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #024 | Group #02 (6/17) | True_OOC -> Pred_DENY | ID: 752 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @JewRussophile Walking rigor mortis
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #025 | Group #02 (7/17) | True_OOC -> Pred_DENY | ID: 784 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii  Best heath ever, until the pride puts her in the hospital or grave
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #026 | Group #02 (8/17) | True_OOC -> Pred_DENY | ID: 793 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @cmrose999 since she can't win by policies its all stage for sympathy vote lol
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #027 | Group #02 (9/17) | True_OOC -> Pred_DENY | ID: 1033 (Twitter)]
+Source Post  : Oh sweet and wholesome Reddit, is it true US citizens have to pay to use US dollar bills as currency?
+Reply Text   : In some States you have Sales tax which means that when you buy something you have to pay a small tax amount ( usually just cents, depending on what’s bought or how much is spent ). You don’t usually notice this tax because you get “used to it” 
+ But in other States you don’t have this Sales Taxes like the one I live in for example. 
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #028 | Group #02 (10/17) | True_OOC -> Pred_DENY | ID: 1044 (Twitter)]
+Source Post  : [serious] Man and dinosaurs lived at the same time.
+Reply Text   : &gt;This would mean, of course, that there would have been millions of creatures during that time that would be “in between,” as amphibians evolved into reptiles. Evidence of these “transitional forms,” as they are called, should be abundant. 
+
+Firstly, no scientist expects fossil evidence to be "abundant." [Fossilisation](https://en.wikipedia.org/wiki/Fossil#Fossilization_processes) is something which happens extremely rarely. An organism has to die in quite specific circumstances in order to end up as a fossil, and the vast majority of plants and animals will just decay into nothing. It's only because of the sheer age of the world and the number of organisms that have lived and died that we are able to find so many fossils. But the fossil record is by it's nature incomplete. 
+
+Secondly, there are plenty of examples of transitional fossils. However, these are also examples of unique species. Any organism discovered which is sufficiently different from other known organisms gets classified as a new species. If we know about Species A and Species C, and we believe Species C to be a descendant of Species A, then we might look for a species which is an ancestor of Species C *and* a descendant of Species A, which we'll call Species B. B would be a "transitional form" between A and C. However, the standard response of creationists is then to ask "Where's the transitional form between A and B?" Futurama summarised this "debate" process [rather well](https://www.youtube.com/watch?v=TTOla3TyfqQ)
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #029 | Group #02 (11/17) | True_OOC -> Pred_DENY | ID: 1084 (Twitter)]
+Source Post  : Is it true the Earth is flat? Is there proof? Why there's people that believes it's true?
+Reply Text   : No. No. And because some people are seriously just that stupid.
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #030 | Group #02 (12/17) | True_OOC -> Pred_DENY | ID: 1099 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : Immigration law violations are crimes too.  So, no, they are *not* less criminally oriented than their U.S. born peers.  
+
+Every single illegal immigrant is a de facto criminal by virtue of breaking U.S. immigration laws. That's a 100% law-breaking record.
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #031 | Group #02 (13/17) | True_OOC -> Pred_DENY | ID: 1150 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : You're saying you've made a judgement call that weed smokers aren't criminals, but that illegal immigrants are. We don't convict people based on popular opinion, it's why we have courts, it's why we despise the idea of lynchings.
+
+I don't agree with illegal immigration, but I also don't call those millions of people 'criminals' - they're in violation of a laws that aren't enforced properly, and the lack of enforcement creates a humanitarian issue of sending people back to countries where they might not even speak the native language.
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #032 | Group #02 (14/17) | True_OOC -> Pred_DENY | ID: 1189 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : CIS is racist garbage propaganda
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #033 | Group #02 (15/17) | True_OOC -> Pred_DENY | ID: 1208 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : This isn’t even debatable: https://cis.org/Camarota/NonCitizens-Committed-Disproportionate-Share-Federal-Crimes-201116
+
+
+Making it easier or harder to immigrate legally has nothing to do with how someone feels about illegals, it has to do wh the economic impact that comes with adding to a population. There’s an excellent lecture called ‘Immigration by numbers’, I’d be interested in your feedback. https://youtu.be/LPjzfGChGlE
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #034 | Group #02 (16/17) | True_OOC -> Pred_DENY | ID: 1228 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : This is a huge problem and will also be a tragically twisted propaganda point for immigration hawks who will pretend it means crime is dropping as immigration enforcement increases. As they crack down on drugs and eliminate social services,  I'm worried we'll see the same thing among citizens, since cops routinely haven't been held accountable for high profile interrace killings.
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #035 | Group #02 (17/17) | True_OOC -> Pred_DENY | ID: 1233 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : Oh boy, have you been on the internet lately? It’s like the KKK in everybody suddenly decided to wake up and a)through the veil of anonymity and b) being emboldened by a white supremacist president people are not afraid to unleash their racist ideologies. Seriously, people aren’t afraid to be “openly” racist now. ( I put “openly” in quotes because it’s the internet.) People are full of hate and they’re blaming their problems on underrepresented minorities and undocumented workers. 
+Ground Truth : OOC | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #036 | Group #03 (1/16) | True_DENY -> Pred_OOC | ID: 298 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper LMAO you have no room to say anything
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #037 | Group #03 (2/16) | True_DENY -> Pred_OOC | ID: 302 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper You're the one that needs help.
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #038 | Group #03 (3/16) | True_DENY -> Pred_OOC | ID: 359 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you're the one who needs help, in form of jail.
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #039 | Group #03 (4/16) | True_DENY -> Pred_OOC | ID: 366 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper LOL bye shut your bitch ass up you need help for being a fucking perv fucking touching asses like you're allowed to
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #040 | Group #03 (5/16) | True_DENY -> Pred_OOC | ID: 377 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper You have NO RIGHT to talk. Please shut up, and get help. Cause this isnt ABOUT YOU. YOU NEED TO STOP!
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #041 | Group #03 (6/16) | True_DENY -> Pred_OOC | ID: 385 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you can't say anything about her, bc of what you did.
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #042 | Group #03 (7/16) | True_DENY -> Pred_OOC | ID: 390 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper delete
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #043 | Group #03 (8/16) | True_DENY -> Pred_OOC | ID: 393 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you have literally no say in this, be quiet.
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #044 | Group #03 (9/16) | True_DENY -> Pred_OOC | ID: 402 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you should be in jail df u out here doing
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #045 | Group #03 (10/16) | True_DENY -> Pred_OOC | ID: 413 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper Weren't you the one who abused her?
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #046 | Group #03 (11/16) | True_DENY -> Pred_OOC | ID: 419 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper fuck of Sam 😒
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #047 | Group #03 (12/16) | True_DENY -> Pred_OOC | ID: 425 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper you reaalllyy have no place to talk. 🤔
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #048 | Group #03 (13/16) | True_DENY -> Pred_OOC | ID: 435 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper shut up!
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #049 | Group #03 (14/16) | True_DENY -> Pred_OOC | ID: 440 (Twitter)]
+Source Post  : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text   : Wooo, worst photoshop ever @NatShupe. Half-hearted offence for Trump, who's been into stimulants since the early '90s.
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #050 | Group #03 (15/16) | True_DENY -> Pred_OOC | ID: 702 (Twitter)]
+Source Post  : 267 days since Sick Hillary had a press conference.
+Reply Text   : @PrisonPlanet Great! Don't you think y'all have enough to commensurate about! There is an addiction to want to bring this lady down! Sexist!
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #051 | Group #03 (16/16) | True_DENY -> Pred_OOC | ID: 1077 (Twitter)]
+Source Post  : Is it true the Earth is flat? Is there proof? Why there's people that believes it's true?
+Reply Text   : It's not. Many pro athletes believe it, but that's because the court is their whole world(which is flat)
+Ground Truth : DENY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #052 | Group #04 (1/12) | True_DENY -> Pred_QUERY | ID: 76 (Twitter)]
+Source Post  : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text   : Understand yet don't agree “@AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in Paris far from attacks.”
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #053 | Group #04 (2/12) | True_DENY -> Pred_QUERY | ID: 192 (Twitter)]
+Source Post  : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text   : I doubt any pilot would say 'Emergency', but rather 'Mayday' RT "@airlivenet NEWS: 'Emergency Emergency' was the final distress call #4U9525
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #054 | Group #04 (3/12) | True_DENY -> Pred_QUERY | ID: 225 (Twitter)]
+Source Post  : Germanwings co-pilot battled depression in '09, friends say. http://t.co/srhDPf4Zn5 http://t.co/I3Zd1RyNud
+Reply Text   : @EddieSureman all the tweet is doing is stating a fact. Not evidence.
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #055 | Group #04 (4/12) | True_DENY -> Pred_QUERY | ID: 280 (Twitter)]
+Source Post  : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text   : @Reuters Are you serious? You are quoting BILD as source? How deeply into the bloody stories you want to go? Come one...
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #056 | Group #04 (5/12) | True_DENY -> Pred_QUERY | ID: 336 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper I believe otherwise, she may have an addiction and that's what she was taken for, she was vulnerable. #savemarinajoyce
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #057 | Group #04 (6/12) | True_DENY -> Pred_QUERY | ID: 640 (Twitter)]
+Source Post  : 267 days since Sick Hillary had a press conference.
+Reply Text   : @PrisonPlanet 
+
+Probably another "fallacious" claim.....
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #058 | Group #04 (7/12) | True_DENY -> Pred_QUERY | ID: 653 (Twitter)]
+Source Post  : 267 days since Sick Hillary had a press conference.
+Reply Text   : @PrisonPlanet wha do you mean she had one with Anderson cooper over the telephone 😭
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #059 | Group #04 (8/12) | True_DENY -> Pred_QUERY | ID: 723 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii I think it is weird to suggest that catching a bug makes you unfit to lead a country.
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #060 | Group #04 (9/12) | True_DENY -> Pred_QUERY | ID: 905 (Twitter)]
+Source Post  : The latest @CBCNews on #Ottawa shootings. Gunman killed inside Parliament, soldier shot at War Memorial. http://t.co/kngapKTSCe #cdnpoli
+Reply Text   : @Trial_Watcher1 @CBCAlerts @CBCNews And the news I'm watching right now are saying so much different than what you're posting in here LOL
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #061 | Group #04 (10/12) | True_DENY -> Pred_QUERY | ID: 954 (Twitter)]
+Source Post  : Take a break from bashing Cheney and waterboarding. Possible ISIS terrorist attack ongoing in Sydney. http://t.co/nkksw4ozE2
+Reply Text   : @exjon its NOT the same flag that Isis uses
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #062 | Group #04 (11/12) | True_DENY -> Pred_QUERY | ID: 1203 (Twitter)]
+Source Post  : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text   : What's the rate between legal and illegal immigrant in prison? How many of the illegal immigrants are in prison for immigration related crimes?
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #063 | Group #04 (12/12) | True_DENY -> Pred_QUERY | ID: 1294 (Twitter)]
+Source Post  : Debunk this: Mt. Etna has already put out more than 10,000x tbe CO2 than humankind has in its entire existence.
+Reply Text   : You didn't read the caption on the photo. OP is referring to entire existence of humans, not of Mt. Etna. What would it mean entire existence of a mountain anyway? How could one measure the beginning of a mountain? The first grain of sand that built it? There's no plaque "Established 1908" on mountains.
+Ground Truth : DENY | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #064 | Group #05 (1/12) | True_OOC -> Pred_QUERY | ID: 52 (Twitter)]
+Source Post  : #BREAKING Paris hostage-taker 'knows' one Charlie Hebdo killer: source
+Reply Text   : @RichardSP86 Exactly this. Especially with the amount of charges against him. I still really don't understand how he had walked free.
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #065 | Group #05 (2/12) | True_OOC -> Pred_QUERY | ID: 144 (Twitter)]
+Source Post  : Police name the officer who shot #Ferguson teenager #MichaelBrown. Watch: http://t.co/O76WptH1nE 
+http://t.co/R6bxjsY9CZ
+Reply Text   : @ATD_6 @CNNVideo @CNN you can call it what you like still sounds like fabrication thank you
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #066 | Group #05 (3/12) | True_OOC -> Pred_QUERY | ID: 213 (Twitter)]
+Source Post  : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text   : @PascalSyn @larsst plus af447 was exceptionnal weather conditions
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #067 | Group #05 (4/12) | True_OOC -> Pred_QUERY | ID: 437 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @LisaVanmerban @sampepper ouais mais regarde ce qu'il a tweete ce bolosse après il dit sans doute vrai mais bon
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #068 | Group #05 (5/12) | True_OOC -> Pred_QUERY | ID: 443 (Twitter)]
+Source Post  : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text   : @NatShupe Here he is with her back in 2011. https://t.co/JROOeXPHtq
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #069 | Group #05 (6/12) | True_OOC -> Pred_QUERY | ID: 450 (Twitter)]
+Source Post  : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text   : @NatShupe  Thats the same guy that approached her and told her to talk at the podium a few days ago. Then she woke up.
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #070 | Group #05 (7/12) | True_OOC -> Pred_QUERY | ID: 454 (Twitter)]
+Source Post  : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text   : @NatShupe Look like he is a doctor with fellowship training in clinical neurophysiology/epilepsy. No suprise
+
+https://t.co/6fu7aDDYP5
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #071 | Group #05 (8/12) | True_OOC -> Pred_QUERY | ID: 598 (Twitter)]
+Source Post  : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text   : @ATrumping @sue51684 @asamjulian lol Hilary having trouble passing the bar
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #072 | Group #05 (9/12) | True_OOC -> Pred_QUERY | ID: 745 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @MattyMansell @GoykhmanAlla @mitchellvii I'm guessing uncle joe?????
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #073 | Group #05 (10/12) | True_OOC -> Pred_QUERY | ID: 754 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @ToddHeadleeAZ So we will finally get a tRUMP proper medical evaluation? (other than the one he dictated fromhis limo?)@mitchellvii @FoxNews
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #074 | Group #05 (11/12) | True_OOC -> Pred_QUERY | ID: 882 (Twitter)]
+Source Post  : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text   : “@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/EFkaKoY3u1” new link.
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #075 | Group #05 (12/12) | True_OOC -> Pred_QUERY | ID: 1081 (Twitter)]
+Source Post  : Is it true the Earth is flat? Is there proof? Why there's people that believes it's true?
+Reply Text   : I always think about this, but why would "the government" hide that the earth is actually flat? What would they win with us believing that? lol
+Ground Truth : OOC | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #076 | Group #06 (1/11) | True_SUPPORT -> Pred_QUERY | ID: 70 (Twitter)]
+Source Post  : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text   : ??!! RT @AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #077 | Group #06 (2/11) | True_SUPPORT -> Pred_QUERY | ID: 247 (Twitter)]
+Source Post  : GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT …’Hero of Islamic State’? http://t.co/J8budBthpm via @gatewaypundit
+Reply Text   : NOT shocked. MT @gatewaypundit GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT’Hero of Islamic State’? http://t.co/yq2IQ8u4LQ
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #078 | Group #06 (3/11) | True_SUPPORT -> Pred_QUERY | ID: 269 (Twitter)]
+Source Post  : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text   : @Reuters @CircusMaximus14 You don't say?
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #079 | Group #06 (4/11) | True_SUPPORT -> Pred_QUERY | ID: 503 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter Rudy,,Truth,,really!?!
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #080 | Group #06 (5/11) | True_SUPPORT -> Pred_QUERY | ID: 564 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter @fmanjoo So multiple doctors don't count but only Hillary's do? Do you even understand her conditions? https://t.co/GVSjvAxsJi
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #081 | Group #06 (6/11) | True_SUPPORT -> Pred_QUERY | ID: 613 (Twitter)]
+Source Post  : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text   : @asamjulian Definitely something is wrong!
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #082 | Group #06 (7/11) | True_SUPPORT -> Pred_QUERY | ID: 615 (Twitter)]
+Source Post  : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text   : @asamjulian @abusedtaxpayer Looks like a woman that has a hard time using her legs?
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #083 | Group #06 (8/11) | True_SUPPORT -> Pred_QUERY | ID: 716 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii This "medical episode" as @FoxNews is calling it will definitely heighten the suggestion that something is up with her health
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #084 | Group #06 (9/11) | True_SUPPORT -> Pred_QUERY | ID: 753 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii Twitter had 'Medical Episode' trending, but it seems to have disappeared. Twitter covering up for Hillary.
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #085 | Group #06 (10/11) | True_SUPPORT -> Pred_QUERY | ID: 876 (Twitter)]
+Source Post  : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text   : “@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/6SVYevOT4V” Disturbing
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #086 | Group #06 (11/11) | True_SUPPORT -> Pred_QUERY | ID: 895 (Twitter)]
+Source Post  : The latest @CBCNews on #Ottawa shootings. Gunman killed inside Parliament, soldier shot at War Memorial. http://t.co/kngapKTSCe #cdnpoli
+Reply Text   : @ImStillSassy @CBCAlerts @CBCNews One parelent guard was killed today, two wounded. Attack was from 2 gunmen
+Ground Truth : SUPPORT | Qwen3-VL Pred: QUERY (Raw: QUERY)
+==================================================================================
+[Error #087 | Group #07 (1/9) | True_DENY -> Pred_SUPPORT | ID: 132 (Twitter)]
+Source Post  : .@AP I demand you retract the lie that people in #Ferguson were shouting "kill the police", local reporting has refuted your ugly racism
+Reply Text   : @QuadCityPat @Nikki528 @AP yes RETRACT the lie, don't try and cover it up. Issue a RETRACTION admit error &amp; show journalistic integrity
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #088 | Group #07 (2/9) | True_DENY -> Pred_SUPPORT | ID: 136 (Twitter)]
+Source Post  : .@AP I demand you retract the lie that people in #Ferguson were shouting "kill the police", local reporting has refuted your ugly racism
+Reply Text   : @QuadCityPat @AP I join you in this demand. Unconscionable.
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #089 | Group #07 (3/9) | True_DENY -> Pred_SUPPORT | ID: 337 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper u need rehab 😚
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #090 | Group #07 (4/9) | True_DENY -> Pred_SUPPORT | ID: 532 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter Clearly @hillaryclinton has an illness.  Chronic lying, catheter bag, stools, pillows, sleeping through calls, hiring rejects
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #091 | Group #07 (5/9) | True_DENY -> Pred_SUPPORT | ID: 538 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @iHeart_AshBri @brianstelter I'm NOT A REPUBLICAN NOR AM I STUPID. ONE IS CLEARLY MUCH HEALTHIER THAN THE OTHER
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #092 | Group #07 (6/9) | True_DENY -> Pred_SUPPORT | ID: 541 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter @CNN yeah the old bat being carried up stairs and propped on pillows is a "smear".
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #093 | Group #07 (7/9) | True_DENY -> Pred_SUPPORT | ID: 543 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter brilliant insight from Dr Brian!
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #094 | Group #07 (8/9) | True_DENY -> Pred_SUPPORT | ID: 553 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter SELTZER- went on line and read about Clinton's illness not one to be played with and explains some of Clinton's behavior
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #095 | Group #07 (9/9) | True_DENY -> Pred_SUPPORT | ID: 738 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii Hillary campaign releases statement do not believe your eyes ears nose or throat... Hillary is just fine
+Ground Truth : DENY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #096 | Group #08 (1/8) | True_QUERY -> Pred_OOC | ID: 110 (Twitter)]
+Source Post  : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text   : @MichaelSkolnik got a state link so I can post to my FB account? ... many thanks
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #097 | Group #08 (2/8) | True_QUERY -> Pred_OOC | ID: 233 (Twitter)]
+Source Post  : Germanwings co-pilot battled depression in '09, friends say. http://t.co/srhDPf4Zn5 http://t.co/I3Zd1RyNud
+Reply Text   : @FoxNews I just wonder if he cried allah un abar b4killing all those people... was he one of the good muslims
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #098 | Group #08 (3/8) | True_QUERY -> Pred_OOC | ID: 381 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper your still relevant ?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #099 | Group #08 (4/8) | True_QUERY -> Pred_OOC | ID: 394 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper didn't you rape her?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #100 | Group #08 (5/8) | True_QUERY -> Pred_OOC | ID: 468 (Twitter)]
+Source Post  : Secret Service tells Infowars: Hillary seriously ill; needs special accommodations Tune in 4pm-6pm CST https://t.co/OQtch0Lewb #trump #tcot
+Reply Text   : @thingfish69 @RealAlexJones @infowars And doesn't the "secret service" operate in secret?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #101 | Group #08 (6/8) | True_QUERY -> Pred_OOC | ID: 651 (Twitter)]
+Source Post  : 267 days since Sick Hillary had a press conference.
+Reply Text   : @PrisonPlanet How many hours/days before I last tweeted to Pretty Paul?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #102 | Group #08 (7/8) | True_QUERY -> Pred_OOC | ID: 872 (Twitter)]
+Source Post  : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text   : @globeandmail @exjon And this is literally at our door. Pres won't secure our borders from #ebola or #ISIS...why is that?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #103 | Group #08 (8/8) | True_QUERY -> Pred_OOC | ID: 914 (Twitter)]
+Source Post  : Canadian soldier who was shot at #Ottawa's War Memorial is a reservist serving with the Argyll and Sutherland Highlanders in #Hamilton, Ont.
+Reply Text   : @2010redmittens @UncleRee1 @TundraGlobal @FletJan @CBCAlerts 
+Why are we paying attention to anything Kenney has to say?Is he the Deputy PM?
+Ground Truth : QUERY | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #104 | Group #09 (1/6) | True_QUERY -> Pred_SUPPORT | ID: 75 (Twitter)]
+Source Post  : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text   : The Marais? RT @AP BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #105 | Group #09 (2/6) | True_QUERY -> Pred_SUPPORT | ID: 190 (Twitter)]
+Source Post  : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text   : @PascalSyn @airlivenet exactly. So emergency would be appropriate, for example in case of cabin decompression, right ?
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #106 | Group #09 (3/6) | True_QUERY -> Pred_SUPPORT | ID: 491 (Twitter)]
+Source Post  : Secret Service tells Infowars: Hillary seriously ill; needs special accommodations Tune in 4pm-6pm CST https://t.co/OQtch0Lewb #trump #tcot
+Reply Text   : @RealAlexJones @infowars does it matter? Shes already won the election. Unfortunately.  Shes a weak candidate trump weaker
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #107 | Group #09 (4/6) | True_QUERY -> Pred_SUPPORT | ID: 841 (Twitter)]
+Source Post  : At the war memorial in. Ottawa. A soldier has been shot. They are giving him treatment now. #breaking http://t.co/cTmlb1LvgG
+Reply Text   : @evansolomoncbc @chextv This makes me so angry!! Hope he is ok. Who would do this to one of our heroes? #HeroesInRealLife
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #108 | Group #09 (5/6) | True_QUERY -> Pred_SUPPORT | ID: 866 (Twitter)]
+Source Post  : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text   : @globeandmail 
+FOX-7 News in Austin Tx here.. May we use you video on the air? We will credit The Globe and Mail.
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #109 | Group #09 (6/6) | True_QUERY -> Pred_SUPPORT | ID: 948 (Twitter)]
+Source Post  : Take a break from bashing Cheney and waterboarding. Possible ISIS terrorist attack ongoing in Sydney. http://t.co/nkksw4ozE2
+Reply Text   : @mermayden @exjon or it could mean that we need to do more intense interrogations too. But your mind just can't fathom that can it?
+Ground Truth : QUERY | Qwen3-VL Pred: SUPPORT (Raw: SUPPORT)
+==================================================================================
+[Error #110 | Group #10 (1/5) | True_SUPPORT -> Pred_DENY | ID: 524 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter Just talking about this BS gives it credibility. You're better than that @brianstelter Stop reciting trumps BS
+Ground Truth : SUPPORT | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #111 | Group #10 (2/5) | True_SUPPORT -> Pred_DENY | ID: 572 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter I know you think you're debunking, but the reality is that your continued coverage of this bogus story just perpetuates it.
+Ground Truth : SUPPORT | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #112 | Group #10 (3/5) | True_SUPPORT -> Pred_DENY | ID: 717 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @ardellbecky1 Hillary is in excellent health if you ignor when she falls down! Heat Stroke today? I don't think so.
+Ground Truth : SUPPORT | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #113 | Group #10 (4/5) | True_SUPPORT -> Pred_DENY | ID: 728 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @kohlweiler I think she's going to drop over dead at some point here.  Not good
+Ground Truth : SUPPORT | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #114 | Group #10 (5/5) | True_SUPPORT -> Pred_DENY | ID: 730 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @JoanieChesnutt At the very peak yes, almost time to go down a cliff and into the earth.
+Ground Truth : SUPPORT | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #115 | Group #11 (1/3) | True_SUPPORT -> Pred_OOC | ID: 326 (Twitter)]
+Source Post  : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text   : @sampepper sure jan
+Ground Truth : SUPPORT | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #116 | Group #11 (2/3) | True_SUPPORT -> Pred_OOC | ID: 950 (Twitter)]
+Source Post  : Take a break from bashing Cheney and waterboarding. Possible ISIS terrorist attack ongoing in Sydney. http://t.co/nkksw4ozE2
+Reply Text   : @exjon This picture is so sad. These girls looked terrified and crying.
+Ground Truth : SUPPORT | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #117 | Group #11 (3/3) | True_SUPPORT -> Pred_OOC | ID: 1053 (Twitter)]
+Source Post  : [serious] Man and dinosaurs lived at the same time.
+Reply Text   : I haven't seen his videos on feminism, but yeah you summed it up pretty well. You've convinced me.
+Ground Truth : SUPPORT | Qwen3-VL Pred: OOC (Raw: OOC)
+==================================================================================
+[Error #118 | Group #12 (1/2) | True_QUERY -> Pred_DENY | ID: 580 (Twitter)]
+Source Post  : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text   : @brianstelter POS liberal clown-demands that people look up "truth"(the propaganda from Hillary's campaign) vs "smears"(raw video evidence)
+Ground Truth : QUERY | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================
+[Error #119 | Group #12 (2/2) | True_QUERY -> Pred_DENY | ID: 768 (Twitter)]
+Source Post  : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text   : @mitchellvii @LRRMV is that why the funeral director is following her around?
+Ground Truth : QUERY | Qwen3-VL Pred: DENY (Raw: DENY)
+==================================================================================

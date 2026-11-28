@@ -1,0 +1,634 @@
+====================================================================================
+   RUMOUREVAL 2019 VALIDATION: LLAMA-3.2-11B-VISION-INSTRUCT (PROMPT VERSION 2)
+====================================================================================
+Dataset File          : rumoureval_2019_validation_balanced.csv (292 rows)
+Model ID              : meta-llama/Llama-3.2-11B-Vision-Instruct (4-bit NF4)
+Prompt Version        : v2
+Inference Time        : 5.64 minutes
+Overall Accuracy      : 55.82% (163/292)
+Total Errors          : 129 / 292
+Macro F1-Score        : 0.5210
+Weighted F1-Score     : 0.5210
+Cohen's Kappa         : 0.4110
+------------------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT (VERSION 2)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.5556    0.5479    0.5517        73
+        DENY     0.5143    0.7397    0.6067        73
+       QUERY     0.6042    0.7945    0.6864        73
+     COMMENT     0.5789    0.1507    0.2391        73
+
+    accuracy                         0.5582       292
+   macro avg     0.5632    0.5582    0.5210       292
+weighted avg     0.5632    0.5582    0.5210       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = LLAMA 3.2 V2 PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            40         23           7             3
+True_DENY                9         54          10             0
+True_QUERY               5          5          58             5
+True_COMMENT            18         23          21            11
+
+[3] PROMPT OPTIMIZATION BENCHMARK (VERSION 1 vs. VERSION 2)
+              Prompt Version  Accuracy (%) Correct/Total  Macro F1  Kappa  SUPPORT F1  DENY F1  QUERY F1  COMMENT F1
+        Version 1 (Baseline)         54.11       158/292    0.5452 0.3881      0.5986   0.4505    0.6316      0.5000
+Version 2 (Linguistic Rules)         55.82       163/292    0.5210 0.4110      0.5517   0.6067    0.6864      0.2391
+          Net Gain (V2 - V1)          1.71            +5   -0.0242 0.0228     -0.0469   0.1563    0.0548     -0.2609
+
+
+[4] VERSION 2 ERROR BREAKDOWN BY CONFUSION PAIR (SORTED BY FREQUENCY)
+ group_rank                   error_pair stance_label llama32_v2_prediction  Error_Count  Serial_Start  Serial_End  Share_of_Errors (%)
+          1    True_COMMENT -> Pred_DENY      COMMENT                  DENY           23             1          23                17.83
+          2    True_SUPPORT -> Pred_DENY      SUPPORT                  DENY           23            24          46                17.83
+          3   True_COMMENT -> Pred_QUERY      COMMENT                 QUERY           21            47          67                16.28
+          4 True_COMMENT -> Pred_SUPPORT      COMMENT               SUPPORT           18            68          85                13.95
+          5      True_DENY -> Pred_QUERY         DENY                 QUERY           10            86          95                 7.75
+          6    True_DENY -> Pred_SUPPORT         DENY               SUPPORT            9            96         104                 6.98
+          7   True_SUPPORT -> Pred_QUERY      SUPPORT                 QUERY            7           105         111                 5.43
+          8   True_QUERY -> Pred_COMMENT        QUERY               COMMENT            5           112         116                 3.88
+          9      True_QUERY -> Pred_DENY        QUERY                  DENY            5           117         121                 3.88
+         10   True_QUERY -> Pred_SUPPORT        QUERY               SUPPORT            5           122         126                 3.88
+         11 True_SUPPORT -> Pred_COMMENT      SUPPORT               COMMENT            3           127         129                 2.33
+
+====================================================================================
+V2 Predictions CSV    : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_zeroshot_predictions.csv
+V2 Report TXT         : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_zeroshot_report.txt
+V2 Sorted Errors CSV  : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_errors_sorted.csv
+V2 Error Log TXT      : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_errors_report.txt
+====================================================================================
+
+[Serial #001 | Group #01 (1/23) | True_COMMENT -> Pred_DENY | Row ID: 144]
+Source Post : Police name the officer who shot #Ferguson teenager #MichaelBrown. Watch: http://t.co/O76WptH1nE 
+http://t.co/R6bxjsY9CZ
+Reply Text  : @ATD_6 @CNNVideo @CNN you can call it what you like still sounds like fabrication thank you
+====================================================================================
+[Serial #002 | Group #01 (2/23) | True_COMMENT -> Pred_DENY | Row ID: 157]
+Source Post : Police name the officer who shot #Ferguson teenager #MichaelBrown. Watch: http://t.co/O76WptH1nE 
+http://t.co/R6bxjsY9CZ
+Reply Text  : @CNNVideo @CNN wow!!! Robbery!!! So that is how they justify it. #MichaelBrown
+====================================================================================
+[Serial #003 | Group #01 (3/23) | True_COMMENT -> Pred_DENY | Row ID: 215]
+Source Post : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text  : @damienramage radio call to passengers: not a priority at all !!
+====================================================================================
+[Serial #004 | Group #01 (4/23) | True_COMMENT -> Pred_DENY | Row ID: 282]
+Source Post : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text  : @Reuters  149 lives at the behest of a depressed pilot 
+https://t.co/mpbNeI9Ity
+====================================================================================
+[Serial #005 | Group #01 (5/23) | True_COMMENT -> Pred_DENY | Row ID: 357]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper right "SHE" needs help. Yet ur the one who sexually abused her. Right or wrong?
+====================================================================================
+[Serial #006 | Group #01 (6/23) | True_COMMENT -> Pred_DENY | Row ID: 407]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper you're the one who raped her, you need help, you need help in the form of "rehab"
+====================================================================================
+[Serial #007 | Group #01 (7/23) | True_COMMENT -> Pred_DENY | Row ID: 408]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper look who's come crawling out of the woodwork.
+====================================================================================
+[Serial #008 | Group #01 (8/23) | True_COMMENT -> Pred_DENY | Row ID: 437]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @LisaVanmerban @sampepper ouais mais regarde ce qu'il a tweete ce bolosse après il dit sans doute vrai mais bon
+====================================================================================
+[Serial #009 | Group #01 (9/23) | True_COMMENT -> Pred_DENY | Row ID: 439]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : @NatShupe LOL...She needs more than Valium to help her out.
+====================================================================================
+[Serial #010 | Group #01 (10/23) | True_COMMENT -> Pred_DENY | Row ID: 602]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @plewis1956 @PrimMrs @noblefacts @asamjulian No reports out stating SUV made ESPECIALLY low for HC
+====================================================================================
+[Serial #011 | Group #01 (11/23) | True_COMMENT -> Pred_DENY | Row ID: 699]
+Source Post : 267 days since Sick Hillary had a press conference.
+Reply Text  : @PrisonPlanet #HillarysHealth blood donors for sick Hillary ...that monster killed Seth Green
+====================================================================================
+[Serial #012 | Group #01 (12/23) | True_COMMENT -> Pred_DENY | Row ID: 737]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @DefendUrRights @wraithvenge @mitchellvii yesterday, #BasketOfDeplrables was a distraction from #HillarysHealth &amp; emails. Today is opposite.
+====================================================================================
+[Serial #013 | Group #01 (13/23) | True_COMMENT -> Pred_DENY | Row ID: 752]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @JewRussophile Walking rigor mortis
+====================================================================================
+[Serial #014 | Group #01 (14/23) | True_COMMENT -> Pred_DENY | Row ID: 770]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @JimiClint What will happen to America if it gets hot in the 'war room'? She won't give up control
+of the button no matter what
+====================================================================================
+[Serial #015 | Group #01 (15/23) | True_COMMENT -> Pred_DENY | Row ID: 793]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @cmrose999 since she can't win by policies its all stage for sympathy vote lol
+====================================================================================
+[Serial #016 | Group #01 (16/23) | True_COMMENT -> Pred_DENY | Row ID: 1084]
+Source Post : Is it true the Earth is flat? Is there proof? Why there's people that believes it's true?
+Reply Text  : No. No. And because some people are seriously just that stupid.
+====================================================================================
+[Serial #017 | Group #01 (17/23) | True_COMMENT -> Pred_DENY | Row ID: 1099]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : Immigration law violations are crimes too.  So, no, they are *not* less criminally oriented than their U.S. born peers.  
+
+Every single illegal immigrant is a de facto criminal by virtue of breaking U.S. immigration laws. That's a 100% law-breaking record.
+====================================================================================
+[Serial #018 | Group #01 (18/23) | True_COMMENT -> Pred_DENY | Row ID: 1189]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : CIS is racist garbage propaganda
+====================================================================================
+[Serial #019 | Group #01 (19/23) | True_COMMENT -> Pred_DENY | Row ID: 1244]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : Anybody that uses cis.org as a source has zero credibility. You should know this by now.
+====================================================================================
+[Serial #020 | Group #01 (20/23) | True_COMMENT -> Pred_DENY | Row ID: 1280]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : Most Christians recognize that while the Sermon on the Mount was inspirational, it was also unrealistic.  The same is true for your open borders preferences.
+====================================================================================
+[Serial #021 | Group #01 (21/23) | True_COMMENT -> Pred_DENY | Row ID: 1318]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : SS
+
+If the government loved us they would hand out free Vit C and worry about iodine levels. 
+
+Instead, like an abusive partner, they dump nero-toxins in the drinking water and allow chemicals no on can pronounce into the food.
+
+You know, maybe the government doesn't love us.
+====================================================================================
+[Serial #022 | Group #01 (22/23) | True_COMMENT -> Pred_DENY | Row ID: 1403]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : It turns out that iodine does decrease in table salt: https://sci-hub.tw/https://doi.org/10.1111/j.1365-2621.2007.01538.x
+
+"The highest iodine losses were recorded in table salt
+storing. Within 150 days of table salt storage at medium
+humidity and limited air access (i.e. in closed jars) iodine
+level decreased by c. 45%."
+====================================================================================
+[Serial #023 | Group #01 (23/23) | True_COMMENT -> Pred_DENY | Row ID: 1405]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : No but there is plenty of red meat that is easily eaten raw. Even chimps and other apes will eat raw red meat. 
+====================================================================================
+[Serial #024 | Group #02 (1/23) | True_SUPPORT -> Pred_DENY | Row ID: 247]
+Source Post : GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT …’Hero of Islamic State’? http://t.co/J8budBthpm via @gatewaypundit
+Reply Text  : NOT shocked. MT @gatewaypundit GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT’Hero of Islamic State’? http://t.co/yq2IQ8u4LQ
+====================================================================================
+[Serial #025 | Group #02 (2/23) | True_SUPPORT -> Pred_DENY | Row ID: 253]
+Source Post : GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT …’Hero of Islamic State’? http://t.co/J8budBthpm via @gatewaypundit
+Reply Text  : @Taxpayers1234 I'm not shocked. Seemed like terrorism to me yet right away they tried to RULE OUT TERRORISM. Always ready to cover it up.
+====================================================================================
+[Serial #026 | Group #02 (3/23) | True_SUPPORT -> Pred_DENY | Row ID: 277]
+Source Post : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text  : @Reuters 
+#GermanWingsCrash #Germanwings The pilot was NOT FIT TO FLY !
+====================================================================================
+[Serial #027 | Group #02 (4/23) | True_SUPPORT -> Pred_DENY | Row ID: 326]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper sure jan
+====================================================================================
+[Serial #028 | Group #02 (5/23) | True_SUPPORT -> Pred_DENY | Row ID: 353]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper you can tell she has a drug problem, everyone else needs to stop making excuses for her.
+====================================================================================
+[Serial #029 | Group #02 (6/23) | True_SUPPORT -> Pred_DENY | Row ID: 396]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper marina is a complete fuck up she lied sam pepper would never do that she's on drugs she's a liar drug addicts lie all the time
+====================================================================================
+[Serial #030 | Group #02 (7/23) | True_SUPPORT -> Pred_DENY | Row ID: 524]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter Just talking about this BS gives it credibility. You're better than that @brianstelter Stop reciting trumps BS
+====================================================================================
+[Serial #031 | Group #02 (8/23) | True_SUPPORT -> Pred_DENY | Row ID: 534]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter please stop reporting on Hillary's health just because some people are making it an issue. It's not. Case over. Move on.
+====================================================================================
+[Serial #032 | Group #02 (9/23) | True_SUPPORT -> Pred_DENY | Row ID: 559]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter @fmanjoo BS There is  something wrong with her, to be so diminished to trade your integrity for a criminal, you're not trusted
+====================================================================================
+[Serial #033 | Group #02 (10/23) | True_SUPPORT -> Pred_DENY | Row ID: 564]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter @fmanjoo So multiple doctors don't count but only Hillary's do? Do you even understand her conditions? https://t.co/GVSjvAxsJi
+====================================================================================
+[Serial #034 | Group #02 (11/23) | True_SUPPORT -> Pred_DENY | Row ID: 572]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter I know you think you're debunking, but the reality is that your continued coverage of this bogus story just perpetuates it.
+====================================================================================
+[Serial #035 | Group #02 (12/23) | True_SUPPORT -> Pred_DENY | Row ID: 600]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @asamjulian Unfit for the office, both physically and morally. @HillaryClinton #NeverHillary
+====================================================================================
+[Serial #036 | Group #02 (13/23) | True_SUPPORT -> Pred_DENY | Row ID: 615]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @asamjulian @abusedtaxpayer Looks like a woman that has a hard time using her legs?
+====================================================================================
+[Serial #037 | Group #02 (14/23) | True_SUPPORT -> Pred_DENY | Row ID: 658]
+Source Post : 267 days since Sick Hillary had a press conference.
+Reply Text  : @PrisonPlanet @NubianAwakening she's busy talking to herself , counting dirty money , pandering to " the little people " , lying to everyone
+====================================================================================
+[Serial #038 | Group #02 (15/23) | True_SUPPORT -> Pred_DENY | Row ID: 717]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @ardellbecky1 Hillary is in excellent health if you ignor when she falls down! Heat Stroke today? I don't think so.
+====================================================================================
+[Serial #039 | Group #02 (16/23) | True_SUPPORT -> Pred_DENY | Row ID: 724]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii 🇺🇸Hillary passed out at the 9/11 Memorial Ceremony today, her knees buckled, went down &amp; lost a shoe poor thang #TrumpPence16
+====================================================================================
+[Serial #040 | Group #02 (17/23) | True_SUPPORT -> Pred_DENY | Row ID: 728]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @kohlweiler I think she's going to drop over dead at some point here.  Not good
+====================================================================================
+[Serial #041 | Group #02 (18/23) | True_SUPPORT -> Pred_DENY | Row ID: 730]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @JoanieChesnutt At the very peak yes, almost time to go down a cliff and into the earth.
+====================================================================================
+[Serial #042 | Group #02 (19/23) | True_SUPPORT -> Pred_DENY | Row ID: 740]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii Also, except for having a 24/7 MD by her side giving her Valium injections, Hillary is in good health! https://t.co/GieNxwTXX7
+====================================================================================
+[Serial #043 | Group #02 (20/23) | True_SUPPORT -> Pred_DENY | Row ID: 742]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii All symptoms point directly to Parkinson's...and this must be revealed and she must be stopped from running. She is unfit.
+====================================================================================
+[Serial #044 | Group #02 (21/23) | True_SUPPORT -> Pred_DENY | Row ID: 753]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii Twitter had 'Medical Episode' trending, but it seems to have disappeared. Twitter covering up for Hillary.
+====================================================================================
+[Serial #045 | Group #02 (22/23) | True_SUPPORT -> Pred_DENY | Row ID: 771]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @Nlev81 looks like HRC has cancer or a blood clot. No fainting, but no control over her body. #AlwaysTrump
+====================================================================================
+[Serial #046 | Group #02 (23/23) | True_SUPPORT -> Pred_DENY | Row ID: 782]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii @lynmacjay In most jobs she would go on leave. Let's face reality even if you like her, she lacks the strength/stamina for job.
+====================================================================================
+[Serial #047 | Group #03 (1/21) | True_COMMENT -> Pred_QUERY | Row ID: 65]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : “@AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.”
+====================================================================================
+[Serial #048 | Group #03 (2/21) | True_COMMENT -> Pred_QUERY | Row ID: 283]
+Source Post : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text  : “@Reuters: Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/bZFsAWgUBC”
+====================================================================================
+[Serial #049 | Group #03 (3/21) | True_COMMENT -> Pred_QUERY | Row ID: 333]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @Kernn_ @sampepper @NathDoe oh shit
+====================================================================================
+[Serial #050 | Group #03 (4/21) | True_COMMENT -> Pred_QUERY | Row ID: 450]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : @NatShupe  Thats the same guy that approached her and told her to talk at the podium a few days ago. Then she woke up.
+====================================================================================
+[Serial #051 | Group #03 (5/21) | True_COMMENT -> Pred_QUERY | Row ID: 500]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter @P1e2h7Patrick -First year Psych students see Trump as megalomaniacal sociopathic bigot -Media TreatN as normal @mmfa @mch7576
+====================================================================================
+[Serial #052 | Group #03 (6/21) | True_COMMENT -> Pred_QUERY | Row ID: 731]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii for a mostly dead lizard
+====================================================================================
+[Serial #053 | Group #03 (7/21) | True_COMMENT -> Pred_QUERY | Row ID: 745]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @MattyMansell @GoykhmanAlla @mitchellvii I'm guessing uncle joe?????
+====================================================================================
+[Serial #054 | Group #03 (8/21) | True_COMMENT -> Pred_QUERY | Row ID: 754]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @ToddHeadleeAZ So we will finally get a tRUMP proper medical evaluation? (other than the one he dictated fromhis limo?)@mitchellvii @FoxNews
+====================================================================================
+[Serial #055 | Group #03 (9/21) | True_COMMENT -> Pred_QUERY | Row ID: 789]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii https://t.co/TZGR28QXiZ
+====================================================================================
+[Serial #056 | Group #03 (10/21) | True_COMMENT -> Pred_QUERY | Row ID: 821]
+Source Post : At the war memorial in. Ottawa. A soldier has been shot. They are giving him treatment now. #breaking http://t.co/cTmlb1LvgG
+Reply Text  : 2nd in 48h :( #terrorism RT @evansolomoncbc: At the war memorial in Ottawa. A soldier has been shot. #breaking http://t.co/uPbZej7rET
+====================================================================================
+[Serial #057 | Group #03 (11/21) | True_COMMENT -> Pred_QUERY | Row ID: 1033]
+Source Post : Oh sweet and wholesome Reddit, is it true US citizens have to pay to use US dollar bills as currency?
+Reply Text  : In some States you have Sales tax which means that when you buy something you have to pay a small tax amount ( usually just cents, depending on what’s bought or how much is spent ). You don’t usually notice this tax because you get “used to it” 
+ But in other States you don’t have this Sales Taxes like the one I live in for example. 
+====================================================================================
+[Serial #058 | Group #03 (12/21) | True_COMMENT -> Pred_QUERY | Row ID: 1044]
+Source Post : [serious] Man and dinosaurs lived at the same time.
+Reply Text  : &gt;This would mean, of course, that there would have been millions of creatures during that time that would be “in between,” as amphibians evolved into reptiles. Evidence of these “transitional forms,” as they are called, should be abundant. 
+
+Firstly, no scientist expects fossil evidence to be "abundant." [Fossilisation](https://en.wikipedia.org/wiki/Fossil#Fossilization_processes) is something which happens extremely rarely. An organism has to die in quite specific circumstances in order to end up as a fossil, and the vast majority of plants and animals will just decay into nothing. It's only because of the sheer age of the world and the number of organisms that have lived and died that we are able to find so many fossils. But the fossil record is by it's nature incomplete. 
+
+Secondly, there are plenty of examples of transitional fossils. However, these are also examples of unique species. Any organism discovered which is sufficiently different from other known organisms gets classified as a new species. If we know about Species A and Species C, and we believe Species C to be a descendant of Species A, then we might look for a species which is an ancestor of Species C *and* a descendant of Species A, which we'll call Species B. B would be a "transitional form" between A and C. However, the standard response of creationists is then to ask "Where's the transitional form between A and B?" Futurama summarised this "debate" process [rather well](https://www.youtube.com/watch?v=TTOla3TyfqQ)
+====================================================================================
+[Serial #059 | Group #03 (13/21) | True_COMMENT -> Pred_QUERY | Row ID: 1059]
+Source Post : Is it true that some people in America gets jailed for life to stealing witout violence? Why?
+Reply Text  : It can. There is regular theft that is a misdemeanor if it's under $1,000. Higher than that is grand larceny. Then there is robbery which falls into several categories.
+
+As to your question though, there are white-collar crimes like embezzlement, fraud, bribery, racketeering, Ponzi schemes, etc. Depending on the seriousness, the judge, and a myriad of other factors, someone can get life sentences or longer for these kinds of crimes. Some countries punish white-collar crime with death sentences as well.
+====================================================================================
+[Serial #060 | Group #03 (14/21) | True_COMMENT -> Pred_QUERY | Row ID: 1081]
+Source Post : Is it true the Earth is flat? Is there proof? Why there's people that believes it's true?
+Reply Text  : I always think about this, but why would "the government" hide that the earth is actually flat? What would they win with us believing that? lol
+====================================================================================
+[Serial #061 | Group #03 (15/21) | True_COMMENT -> Pred_QUERY | Row ID: 1150]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : You're saying you've made a judgement call that weed smokers aren't criminals, but that illegal immigrants are. We don't convict people based on popular opinion, it's why we have courts, it's why we despise the idea of lynchings.
+
+I don't agree with illegal immigration, but I also don't call those millions of people 'criminals' - they're in violation of a laws that aren't enforced properly, and the lack of enforcement creates a humanitarian issue of sending people back to countries where they might not even speak the native language.
+====================================================================================
+[Serial #062 | Group #03 (16/21) | True_COMMENT -> Pred_QUERY | Row ID: 1191]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : So would that make you a de facto criminal if you were ever speeding?
+====================================================================================
+[Serial #063 | Group #03 (17/21) | True_COMMENT -> Pred_QUERY | Row ID: 1228]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : This is a huge problem and will also be a tragically twisted propaganda point for immigration hawks who will pretend it means crime is dropping as immigration enforcement increases. As they crack down on drugs and eliminate social services,  I'm worried we'll see the same thing among citizens, since cops routinely haven't been held accountable for high profile interrace killings.
+====================================================================================
+[Serial #064 | Group #03 (18/21) | True_COMMENT -> Pred_QUERY | Row ID: 1233]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : Oh boy, have you been on the internet lately? It’s like the KKK in everybody suddenly decided to wake up and a)through the veil of anonymity and b) being emboldened by a white supremacist president people are not afraid to unleash their racist ideologies. Seriously, people aren’t afraid to be “openly” racist now. ( I put “openly” in quotes because it’s the internet.) People are full of hate and they’re blaming their problems on underrepresented minorities and undocumented workers. 
+====================================================================================
+[Serial #065 | Group #03 (19/21) | True_COMMENT -> Pred_QUERY | Row ID: 1254]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : Deterrent? As in separating parents from children? We must pursue strategies to fix immigration without dehumanizing people. Human dignity is not dependent on where you are born.
+
+I’ll be frank in what I think should happen. We should maintain a strong presence on the border, while also being more welcoming to refugees escaping violence in South America. I’m fine with a pseudo-war against the cartels. But we shouldn’t brutalize innocent people.
+====================================================================================
+[Serial #066 | Group #03 (20/21) | True_COMMENT -> Pred_QUERY | Row ID: 1331]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : So what to do if you are allergic to shellfish (the iodine within specifically)?
+====================================================================================
+[Serial #067 | Group #03 (21/21) | True_COMMENT -> Pred_QUERY | Row ID: 1372]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : Very interesting. I've drank ayahuasca many times but had never considered this angle. Thanks!
+====================================================================================
+[Serial #068 | Group #04 (1/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 25]
+Source Post : Appalled by the attack on Charlie Hebdo in Paris, 10 - probably journalists - now confirmed dead. An attack on free speech everywhere.
+Reply Text  : @Cavelloman1 @mjhsinclair @tnewtondunn @VictoriaPeckham and give true meaning to the hashtag #illridewithyou #charliehebdo.
+====================================================================================
+[Serial #069 | Group #04 (2/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 52]
+Source Post : #BREAKING Paris hostage-taker 'knows' one Charlie Hebdo killer: source
+Reply Text  : @RichardSP86 Exactly this. Especially with the amount of charges against him. I still really don't understand how he had walked free.
+====================================================================================
+[Serial #070 | Group #04 (3/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 85]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : @ZachEClark A return to the rise of the Third Reich. And this time US got saddled with the appeaser.
+====================================================================================
+[Serial #071 | Group #04 (4/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 98]
+Source Post : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text  : “@MichaelSkolnik: Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson”
+====================================================================================
+[Serial #072 | Group #04 (5/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 108]
+Source Post : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text  : @MichaelSkolnik fuck these crooked ass cops all around the world...yea i said it
+====================================================================================
+[Serial #073 | Group #04 (6/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 213]
+Source Post : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text  : @PascalSyn @larsst plus af447 was exceptionnal weather conditions
+====================================================================================
+[Serial #074 | Group #04 (7/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 443]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : @NatShupe Here he is with her back in 2011. https://t.co/JROOeXPHtq
+====================================================================================
+[Serial #075 | Group #04 (8/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 453]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : @NatShupe They should put her in a cryogenic vault, un-freeze her when they get a cure for her disease and then let her run for president.
+====================================================================================
+[Serial #076 | Group #04 (9/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 454]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : @NatShupe Look like he is a doctor with fellowship training in clinical neurophysiology/epilepsy. No suprise
+
+https://t.co/6fu7aDDYP5
+====================================================================================
+[Serial #077 | Group #04 (10/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 487]
+Source Post : Secret Service tells Infowars: Hillary seriously ill; needs special accommodations Tune in 4pm-6pm CST https://t.co/OQtch0Lewb #trump #tcot
+Reply Text  : @RealAlexJones 
+LOL.
+Doin' the #TrumpHump
+====================================================================================
+[Serial #078 | Group #04 (11/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 585]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @asamjulian @michelleaukamp @HillaryClinton #HillarysFailingHealth #SickHillary https://t.co/7yEQIQq27W
+====================================================================================
+[Serial #079 | Group #04 (12/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 598]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @ATrumping @sue51684 @asamjulian lol Hilary having trouble passing the bar
+====================================================================================
+[Serial #080 | Group #04 (13/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 784]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii  Best heath ever, until the pride puts her in the hospital or grave
+====================================================================================
+[Serial #081 | Group #04 (14/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 862]
+Source Post : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text  : Wow "@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/6XLV4cXBSj”
+====================================================================================
+[Serial #082 | Group #04 (15/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 974]
+Source Post : Ongoing hostage situation in Sydney café. #sydneysiege Major landmarks like the Sydney Opera House evacuated  http://t.co/fmvq54QmTO
+Reply Text  : @GraniteXchange @BBCWorld be scared! TERRRRRORRRRRRRRRRRR!!!!
+====================================================================================
+[Serial #083 | Group #04 (16/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 1169]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : So basically more immigrants = safer america.
+
+Makes you wonder why trump wants to ban all immigration and build the wall.
+====================================================================================
+[Serial #084 | Group #04 (17/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 1208]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : This isn’t even debatable: https://cis.org/Camarota/NonCitizens-Committed-Disproportionate-Share-Federal-Crimes-201116
+
+
+Making it easier or harder to immigrate legally has nothing to do with how someone feels about illegals, it has to do wh the economic impact that comes with adding to a population. There’s an excellent lecture called ‘Immigration by numbers’, I’d be interested in your feedback. https://youtu.be/LPjzfGChGlE
+====================================================================================
+[Serial #085 | Group #04 (18/18) | True_COMMENT -> Pred_SUPPORT | Row ID: 1426]
+Source Post : Iodine increases IQ and is an essential part of the human diet, yet is absent from almost all salts today.
+Reply Text  : &gt; 7 drops in about a double shot of cold water.
+
+this could definitely be too much for some people to start with though better to start with 1 or 2 drops for a couple of weeks or more and build up , too much iodine after a long deficiency can have some serious reactions. 
+====================================================================================
+[Serial #086 | Group #05 (1/10) | True_DENY -> Pred_QUERY | Row ID: 76]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : Understand yet don't agree “@AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in Paris far from attacks.”
+====================================================================================
+[Serial #087 | Group #05 (2/10) | True_DENY -> Pred_QUERY | Row ID: 192]
+Source Post : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text  : I doubt any pilot would say 'Emergency', but rather 'Mayday' RT "@airlivenet NEWS: 'Emergency Emergency' was the final distress call #4U9525
+====================================================================================
+[Serial #088 | Group #05 (3/10) | True_DENY -> Pred_QUERY | Row ID: 225]
+Source Post : Germanwings co-pilot battled depression in '09, friends say. http://t.co/srhDPf4Zn5 http://t.co/I3Zd1RyNud
+Reply Text  : @EddieSureman all the tweet is doing is stating a fact. Not evidence.
+====================================================================================
+[Serial #089 | Group #05 (4/10) | True_DENY -> Pred_QUERY | Row ID: 440]
+Source Post : Hillary Mystery Handler Spotted With Diazepam Pen (seizure drugs) Right Next to Her
+
+►► https://t.co/y9X0yyg5CF https://t.co/oqBvkfpdWy
+Reply Text  : Wooo, worst photoshop ever @NatShupe. Half-hearted offence for Trump, who's been into stimulants since the early '90s.
+====================================================================================
+[Serial #090 | Group #05 (5/10) | True_DENY -> Pred_QUERY | Row ID: 471]
+Source Post : Secret Service tells Infowars: Hillary seriously ill; needs special accommodations Tune in 4pm-6pm CST https://t.co/OQtch0Lewb #trump #tcot
+Reply Text  : @RealAlexJones @infowars The Trolls, Alex is bad he lies, he's nuts, tin foil, etc. And yet here you are kicking a dead dog ? Who's crazy ?
+====================================================================================
+[Serial #091 | Group #05 (6/10) | True_DENY -> Pred_QUERY | Row ID: 653]
+Source Post : 267 days since Sick Hillary had a press conference.
+Reply Text  : @PrisonPlanet wha do you mean she had one with Anderson cooper over the telephone 😭
+====================================================================================
+[Serial #092 | Group #05 (7/10) | True_DENY -> Pred_QUERY | Row ID: 905]
+Source Post : The latest @CBCNews on #Ottawa shootings. Gunman killed inside Parliament, soldier shot at War Memorial. http://t.co/kngapKTSCe #cdnpoli
+Reply Text  : @Trial_Watcher1 @CBCAlerts @CBCNews And the news I'm watching right now are saying so much different than what you're posting in here LOL
+====================================================================================
+[Serial #093 | Group #05 (8/10) | True_DENY -> Pred_QUERY | Row ID: 1203]
+Source Post : Face facts: Immigrants commit fewer crimes than U.S.-born peers
+Reply Text  : What's the rate between legal and illegal immigrant in prison? How many of the illegal immigrants are in prison for immigration related crimes?
+====================================================================================
+[Serial #094 | Group #05 (9/10) | True_DENY -> Pred_QUERY | Row ID: 1294]
+Source Post : Debunk this: Mt. Etna has already put out more than 10,000x tbe CO2 than humankind has in its entire existence.
+Reply Text  : You didn't read the caption on the photo. OP is referring to entire existence of humans, not of Mt. Etna. What would it mean entire existence of a mountain anyway? How could one measure the beginning of a mountain? The first grain of sand that built it? There's no plaque "Established 1908" on mountains.
+====================================================================================
+[Serial #095 | Group #05 (10/10) | True_DENY -> Pred_QUERY | Row ID: 1314]
+Source Post : Debunk this: Fluoride declared neurotoxin, causing an adhd and dyslexia pandemic in millions of children worldwide
+Reply Text  : And apologised/retracted it, to be fair to them. I mean, I doubt you'll find a single medical journal, or perhaps any other sort of major journal, that hasn't published some embarassing guff at one point or another. Which is why of course you can't automatically trust what you read in them; of course, in this case it's more egregious because, I would guess by looking at other articles in the 'natural health' section of that site, they're not normally predisposed to accept something just because it's written in the Lancet, or any other medical journal for that matter.
+====================================================================================
+[Serial #096 | Group #06 (1/9) | True_DENY -> Pred_SUPPORT | Row ID: 132]
+Source Post : .@AP I demand you retract the lie that people in #Ferguson were shouting "kill the police", local reporting has refuted your ugly racism
+Reply Text  : @QuadCityPat @Nikki528 @AP yes RETRACT the lie, don't try and cover it up. Issue a RETRACTION admit error &amp; show journalistic integrity
+====================================================================================
+[Serial #097 | Group #06 (2/9) | True_DENY -> Pred_SUPPORT | Row ID: 136]
+Source Post : .@AP I demand you retract the lie that people in #Ferguson were shouting "kill the police", local reporting has refuted your ugly racism
+Reply Text  : @QuadCityPat @AP I join you in this demand. Unconscionable.
+====================================================================================
+[Serial #098 | Group #06 (3/9) | True_DENY -> Pred_SUPPORT | Row ID: 337]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper u need rehab 😚
+====================================================================================
+[Serial #099 | Group #06 (4/9) | True_DENY -> Pred_SUPPORT | Row ID: 532]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter Clearly @hillaryclinton has an illness.  Chronic lying, catheter bag, stools, pillows, sleeping through calls, hiring rejects
+====================================================================================
+[Serial #100 | Group #06 (5/9) | True_DENY -> Pred_SUPPORT | Row ID: 541]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter @CNN yeah the old bat being carried up stairs and propped on pillows is a "smear".
+====================================================================================
+[Serial #101 | Group #06 (6/9) | True_DENY -> Pred_SUPPORT | Row ID: 543]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter brilliant insight from Dr Brian!
+====================================================================================
+[Serial #102 | Group #06 (7/9) | True_DENY -> Pred_SUPPORT | Row ID: 553]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter SELTZER- went on line and read about Clinton's illness not one to be played with and explains some of Clinton's behavior
+====================================================================================
+[Serial #103 | Group #06 (8/9) | True_DENY -> Pred_SUPPORT | Row ID: 702]
+Source Post : 267 days since Sick Hillary had a press conference.
+Reply Text  : @PrisonPlanet Great! Don't you think y'all have enough to commensurate about! There is an addiction to want to bring this lady down! Sexist!
+====================================================================================
+[Serial #104 | Group #06 (9/9) | True_DENY -> Pred_SUPPORT | Row ID: 723]
+Source Post : Except for the coughing, fainting, apparent seizures and "short-circuits," Hillary is in the peak of health.
+Reply Text  : @mitchellvii I think it is weird to suggest that catching a bug makes you unfit to lead a country.
+====================================================================================
+[Serial #105 | Group #07 (1/7) | True_SUPPORT -> Pred_QUERY | Row ID: 70]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : ??!! RT @AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+====================================================================================
+[Serial #106 | Group #07 (2/7) | True_SUPPORT -> Pred_QUERY | Row ID: 82]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : “@AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.”
+====================================================================================
+[Serial #107 | Group #07 (3/7) | True_SUPPORT -> Pred_QUERY | Row ID: 269]
+Source Post : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text  : @Reuters @CircusMaximus14 You don't say?
+====================================================================================
+[Serial #108 | Group #07 (4/7) | True_SUPPORT -> Pred_QUERY | Row ID: 503]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter Rudy,,Truth,,really!?!
+====================================================================================
+[Serial #109 | Group #07 (5/7) | True_SUPPORT -> Pred_QUERY | Row ID: 552]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : .@brianstelter your job as press is to write/publish THE TRUTH, not send ppl into fever swamps to decipher it from fake conspiracy theories
+====================================================================================
+[Serial #110 | Group #07 (6/7) | True_SUPPORT -> Pred_QUERY | Row ID: 567]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter Can we *not* participate in the mainstreaming of conspiracy theories?  "Many ppl are saying" it reinforces misinformation.
+====================================================================================
+[Serial #111 | Group #07 (7/7) | True_SUPPORT -> Pred_QUERY | Row ID: 878]
+Source Post : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text  : “@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/gisvSVGgvc” here it is
+====================================================================================
+[Serial #112 | Group #08 (1/5) | True_QUERY -> Pred_COMMENT | Row ID: 110]
+Source Post : Every 28 hours a black male is killed in the United States by police or vigilantes. #Ferguson
+Reply Text  : @MichaelSkolnik got a state link so I can post to my FB account? ... many thanks
+====================================================================================
+[Serial #113 | Group #08 (2/5) | True_QUERY -> Pred_COMMENT | Row ID: 160]
+Source Post : Police name the officer who shot #Ferguson teenager #MichaelBrown. Watch: http://t.co/O76WptH1nE 
+http://t.co/R6bxjsY9CZ
+Reply Text  : @CNNVideo @CNN lol cnn is first to report this. Did you find that plane yet?
+====================================================================================
+[Serial #114 | Group #08 (3/5) | True_QUERY -> Pred_COMMENT | Row ID: 554]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter @fmanjoo hey stelter, manjuice, what's it been now..... +260 days.....what's up with that?
+====================================================================================
+[Serial #115 | Group #08 (4/5) | True_QUERY -> Pred_COMMENT | Row ID: 604]
+Source Post : Sick Hillary is seen here using great caution as she attempts to get out of a car. #HillarysHealth https://t.co/1ys6vMJrds
+Reply Text  : @asamjulian is that a minivan?
+====================================================================================
+[Serial #116 | Group #08 (5/5) | True_QUERY -> Pred_COMMENT | Row ID: 651]
+Source Post : 267 days since Sick Hillary had a press conference.
+Reply Text  : @PrisonPlanet How many hours/days before I last tweeted to Pretty Paul?
+====================================================================================
+[Serial #117 | Group #09 (1/5) | True_QUERY -> Pred_DENY | Row ID: 233]
+Source Post : Germanwings co-pilot battled depression in '09, friends say. http://t.co/srhDPf4Zn5 http://t.co/I3Zd1RyNud
+Reply Text  : @FoxNews I just wonder if he cried allah un abar b4killing all those people... was he one of the good muslims
+====================================================================================
+[Serial #118 | Group #09 (2/5) | True_QUERY -> Pred_DENY | Row ID: 276]
+Source Post : Germanwings co-pilot had serious depressive episode: Bild newspaper http://t.co/RgSTrehD21
+Reply Text  : @Reuters 
+
+stop kidding, ....converted or not?
+====================================================================================
+[Serial #119 | Group #09 (3/5) | True_QUERY -> Pred_DENY | Row ID: 394]
+Source Post : Anyone who knows Marina Joyce personally knows she has a serious drug addiction. she needs help, but in the form of rehab #savemarinajoyce
+Reply Text  : @sampepper didn't you rape her?
+====================================================================================
+[Serial #120 | Group #09 (4/5) | True_QUERY -> Pred_DENY | Row ID: 580]
+Source Post : "Go online &amp; put down 'Hillary Clinton illness,'" Rudy says. Yes -- but look up the truth -- not health smears  https://t.co/EprqiZhAxM
+Reply Text  : @brianstelter POS liberal clown-demands that people look up "truth"(the propaganda from Hillary's campaign) vs "smears"(raw video evidence)
+====================================================================================
+[Serial #121 | Group #09 (5/5) | True_QUERY -> Pred_DENY | Row ID: 979]
+Source Post : Ongoing hostage situation in Sydney café. #sydneysiege Major landmarks like the Sydney Opera House evacuated  http://t.co/fmvq54QmTO
+Reply Text  : Did your host really say we shouldn't jump to conclusions? You think the guy with a gun is pissed off about coffee? C'mon @BBCWorld
+====================================================================================
+[Serial #122 | Group #10 (1/5) | True_QUERY -> Pred_SUPPORT | Row ID: 75]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : The Marais? RT @AP BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+====================================================================================
+[Serial #123 | Group #10 (2/5) | True_QUERY -> Pred_SUPPORT | Row ID: 190]
+Source Post : NEWS: 'Emergency Emergency' was the final distress call that was sent from the cockpit of flight #4U9525  - @PollyR_Aviation
+Reply Text  : @PascalSyn @airlivenet exactly. So emergency would be appropriate, for example in case of cabin decompression, right ?
+====================================================================================
+[Serial #124 | Group #10 (3/5) | True_QUERY -> Pred_SUPPORT | Row ID: 841]
+Source Post : At the war memorial in. Ottawa. A soldier has been shot. They are giving him treatment now. #breaking http://t.co/cTmlb1LvgG
+Reply Text  : @evansolomoncbc @chextv This makes me so angry!! Hope he is ok. Who would do this to one of our heroes? #HeroesInRealLife
+====================================================================================
+[Serial #125 | Group #10 (4/5) | True_QUERY -> Pred_SUPPORT | Row ID: 866]
+Source Post : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text  : @globeandmail 
+FOX-7 News in Austin Tx here.. May we use you video on the air? We will credit The Globe and Mail.
+====================================================================================
+[Serial #126 | Group #10 (5/5) | True_QUERY -> Pred_SUPPORT | Row ID: 948]
+Source Post : Take a break from bashing Cheney and waterboarding. Possible ISIS terrorist attack ongoing in Sydney. http://t.co/nkksw4ozE2
+Reply Text  : @mermayden @exjon or it could mean that we need to do more intense interrogations too. But your mind just can't fathom that can it?
+====================================================================================
+[Serial #127 | Group #11 (1/3) | True_SUPPORT -> Pred_COMMENT | Row ID: 69]
+Source Post : BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+Reply Text  : sacrébleu! RT @AP: BREAKING: Police order all shops closed in famed Jewish neighborhood in central Paris far from attacks.
+====================================================================================
+[Serial #128 | Group #11 (2/3) | True_SUPPORT -> Pred_COMMENT | Row ID: 876]
+Source Post : Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/FOu4PbNCDq
+Reply Text  : “@globeandmail: Footage from Globe reporter captures exchange of gun fire in Parliament Hill building https://t.co/6SVYevOT4V” Disturbing
+====================================================================================
+[Serial #129 | Group #11 (3/3) | True_SUPPORT -> Pred_COMMENT | Row ID: 950]
+Source Post : Take a break from bashing Cheney and waterboarding. Possible ISIS terrorist attack ongoing in Sydney. http://t.co/nkksw4ozE2
+Reply Text  : @exjon This picture is so sad. These girls looked terrified and crying.
+====================================================================================

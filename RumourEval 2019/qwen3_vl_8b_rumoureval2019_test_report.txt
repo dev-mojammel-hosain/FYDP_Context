@@ -1,0 +1,45 @@
+==================================================================================
+   QWEN3-VL-8B-INSTRUCT: RUMOUREVAL 2019 TEST REPORT
+==================================================================================
+Dataset Source                : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_test.csv
+Test Comments Evaluated       : 1675 (Unannotated/Skipped: 0)
+Inference Runtime             : 14.56 minutes
+Overall Comment Accuracy      : 43.16% (723/1675)
+Macro F1-Score (Official)     : 0.3169
+Weighted F1-Score (4-Class)   : 0.5088
+Cohen's Kappa (Inter-Rater)   : 0.1272 [Slight / Poor Agreement]
+----------------------------------------------------------------------------------
+
+[1] PER-CLASS STANCE CLASSIFICATION REPORT (GROUND TRUTH VS. QWEN3-VL-8B)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.0951    0.3365    0.1483       104
+        DENY     0.2251    0.7000    0.3406       100
+       QUERY     0.1284    0.7121    0.2176        66
+         OOC     0.9063    0.4064    0.5612      1405
+
+    accuracy                         0.4316      1675
+   macro avg     0.3387    0.5388    0.3169      1675
+weighted avg     0.7847    0.4316    0.5088      1675
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = QWEN3-VL-8B-INSTRUCT)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_OOC
+True_SUPPORT            35         14          19        36
+True_DENY                4         70          14        12
+True_QUERY               3          5          47        11
+True_OOC               326        222         286       571
+
+
+[3] PLATFORM-STRATIFIED PERFORMANCE (TWITTER VS. REDDIT)
+Platform  Comments  Share (%)  Accuracy (%)  Macro F1  Cohen Kappa
+ Twitter      1675      100.0         43.16    0.3169       0.1272
+
+
+[4] REPLY LENGTH TIER PERFORMANCE
+  Reply Length Tier  Comments  Accuracy (%)  Macro F1
+  Short (1-5 words)       307         54.07    0.4241
+Medium (6-15 words)       653         47.47    0.3528
+   Long (>15 words)       715         34.55    0.2436
+
+==================================================================================

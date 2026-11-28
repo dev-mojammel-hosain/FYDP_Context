@@ -1,0 +1,76 @@
+==============================================================================
+   LLAMA-3.2-11B-VISION-INSTRUCT: HUMAN VALIDATION & IMAGE ANALYSIS REPORT
+==============================================================================
+Validated Posts Evaluated     : 50
+Validated Comments Evaluated  : 934 (Unannotated/Skipped: 0)
+Overall Comment Accuracy      : 84.58% (790/934)
+Macro F1-Score (4-Class)      : 0.5588
+Weighted F1-Score (4-Class)   : 0.7948
+Cohen's Kappa (Inter-Rater)   : 0.7266 [Substantial Agreement]
+------------------------------------------------------------------------------
+
+[1] PER-CLASS STANCE CLASSIFICATION REPORT (HUMAN GROUND TRUTH VS. VLM)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.8663    0.9813    0.9202       482
+        DENY     0.8283    0.9590    0.8889       317
+       QUERY     0.6190    0.3250    0.4262        40
+         OOC     0.0000    0.0000    0.0000        95
+
+    accuracy                         0.8458       934
+   macro avg     0.5784    0.5663    0.5588       934
+weighted avg     0.7547    0.8458    0.7948       934
+
+
+[2] CONFUSION MATRIX (ROWS = HUMAN GROUND TRUTH | COLS = LLAMA 3.2 VISION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_OOC
+True_SUPPORT           473          9           0         0
+True_DENY               11        304           2         0
+True_QUERY              19          8          13         0
+True_OOC                43         46           6         0
+
+
+[3] VERACITY-STRATIFIED PERFORMANCE (FAKE VS. REAL POSTS)
+Veracity  Posts  Comments  Accuracy (%)  Macro F1  Cohen Kappa
+    Fake     25       484         87.81    0.5572       0.7808
+    Real     25       450         81.11    0.5520       0.6588
+
+
+[4] POST-LEVEL MEDIA TRIAL AGGREGATION AGREEMENT (HUMAN VS. VLM)
+Evaluated Posts (Non-Pruned)  : 50
+Post-Level Media Trial Match  : 98.00% (49/50)
+Post-Level Cohen's Kappa      : 0.9467
+
+
+[5] MULTIMODAL IMAGE ANALYSIS REPORT
+------------------------------------------------------------------------------
+A. Visual-Textual Coreference Performance (Image-Dependent vs. Text-Only Discourse):
+            Discourse Type  Comments  Share (%)  Accuracy (%)  Macro F1  Cohen Kappa
+Visually Grounded Comments        65       6.96         93.85    0.8546       0.8810
+   Purely Textual Comments       869      93.04         83.89    0.5506       0.7161
+
+B. Local Image Repository Audit (/content/drive/MyDrive/FYDP Testing/downloaded_image):
+   Images Verified on Disk    : 50 / 50 posts
+   Mean Image Dimensions      : 313 x 281 px
+   Mean Resolution            : 0.088 MP (Min: 0.017, Max: 0.158)
+   Color Modes Detected       : {'RGB': 50}
+
+Image Resolution Tier  Posts  Comments  VLM Accuracy (%)  Macro F1
+   Low-Res (<0.25 MP)     50       934             84.58    0.5588
+
+C. Visual Deception Archetype Breakdown by Subreddit Community:
+ Subreddit Community Veracity  Posts  Comments  VLM Accuracy (%)  Macro F1
+  subredditsimulator     Fake      9       182             96.15    0.4916
+    photoshopbattles     Real      7       140             75.71    0.5284
+   mildlyinteresting     Real      8       124             77.42    0.4501
+       upliftingnews     Real      5        88             88.64    0.4743
+          pareidolia     Fake      4        84             77.38    0.4848
+         nottheonion     Real      4        73             89.04    0.6116
+   propagandaposters     Fake      3        60             81.67    0.4260
+      savedyouaclick     Fake      3        60             93.33    0.7234
+     fakehistoryporn     Fake      3        53             69.81    0.4737
+misleadingthumbnails     Fake      2        35             97.14    0.6617
+         neutralnews     Real      1        25             80.00    0.6626
+     fakealbumcovers     Fake      1        10             90.00    0.6410
+
+==============================================================================

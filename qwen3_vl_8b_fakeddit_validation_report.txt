@@ -1,0 +1,77 @@
+==================================================================================
+   QWEN3-VL-8B-INSTRUCT: FAKEDDIT HUMAN VALIDATION & IMAGE ANALYSIS REPORT
+==================================================================================
+Validated Posts Evaluated     : 50
+Validated Comments Evaluated  : 934 (Unannotated/Skipped: 0)
+Inference Runtime             : 13.10 minutes
+Overall Comment Accuracy      : 29.23% (273/934)
+Macro F1-Score (4-Class)      : 0.2918
+Weighted F1-Score (4-Class)   : 0.3203
+Cohen's Kappa (Inter-Rater)   : 0.1103 [Slight / Poor Agreement]
+----------------------------------------------------------------------------------
+
+[1] PER-CLASS STANCE CLASSIFICATION REPORT (HUMAN GROUND TRUTH VS. QWEN3-VL-8B)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.7576    0.3112    0.4412       482
+        DENY     0.3953    0.1073    0.1687       317
+       QUERY     0.2477    0.6750    0.3624        40
+         OOC     0.1146    0.6526    0.1950        95
+
+    accuracy                         0.2923       934
+   macro avg     0.3788    0.4365    0.2918       934
+weighted avg     0.5474    0.2923    0.3203       934
+
+
+[2] CONFUSION MATRIX (ROWS = HUMAN GROUND TRUTH | COLS = QWEN3-VL-8B-INSTRUCT)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_OOC
+True_SUPPORT           150         44          52       236
+True_DENY               21         34          27       235
+True_QUERY               3          2          27         8
+True_OOC                24          6           3        62
+
+
+[3] VERACITY-STRATIFIED PERFORMANCE (FAKE VS. REAL POSTS)
+Veracity  Posts  Comments  Accuracy (%)  Macro F1  Cohen Kappa
+    Fake     25       484         16.74    0.2029       0.0343
+    Real     25       450         42.67    0.3840       0.2028
+
+
+[4] POST-LEVEL MEDIA TRIAL AGGREGATION AGREEMENT (HUMAN VS. QWEN3-VL-8B)
+Evaluated Posts (Non-Pruned)  : 44
+Post-Level Media Trial Match  : 77.27% (34/44)
+Post-Level Cohen's Kappa      : 0.2000
+
+
+[5] MULTIMODAL IMAGE ANALYSIS REPORT
+----------------------------------------------------------------------------------
+A. Visual-Textual Coreference Performance (Image-Dependent vs. Text-Only Discourse):
+            Discourse Type  Comments  Share (%)  Accuracy (%)  Macro F1  Cohen Kappa
+Visually Grounded Comments        65       6.96         26.15    0.2531       0.0964
+   Purely Textual Comments       869      93.04         29.46    0.2919       0.1094
+
+B. Local Image Repository Audit (/content/drive/MyDrive/FYDP Testing/downloaded_image):
+   Images Verified on Disk    : 50 / 50 posts
+   Mean Image Dimensions      : 313 x 281 px
+   Mean Resolution            : 0.088 MP (Min: 0.017, Max: 0.158)
+   Color Modes Detected       : {'RGB': 50}
+
+Image Resolution Tier  Posts  Comments  VLM Accuracy (%)  Macro F1
+   Low-Res (<0.25 MP)     50       934             29.23    0.2918
+
+C. Visual Deception Archetype Breakdown by Subreddit Community:
+ Subreddit Community Veracity  Posts  Comments  VLM Accuracy (%)  Macro F1
+  subredditsimulator     Fake      9       182              3.30    0.0162
+    photoshopbattles     Real      7       140             47.86    0.3453
+   mildlyinteresting     Real      8       124             45.97    0.3509
+       upliftingnews     Real      5        88             47.73    0.4286
+          pareidolia     Fake      4        84             27.38    0.2868
+         nottheonion     Real      4        73             20.55    0.1567
+   propagandaposters     Fake      3        60             20.00    0.1663
+      savedyouaclick     Fake      3        60             40.00    0.3520
+     fakehistoryporn     Fake      3        53             18.87    0.2203
+misleadingthumbnails     Fake      2        35             14.29    0.0741
+         neutralnews     Real      1        25             44.00    0.4359
+     fakealbumcovers     Fake      1        10             10.00    0.1667
+
+==================================================================================

@@ -1,0 +1,35 @@
+============================================================================
+   RUMOUREVAL 2019 VALIDATION: LLAMA-3.1-8B-INSTRUCT ZERO-SHOT
+============================================================================
+Dataset File          : rumoureval_2019_validation_balanced.csv (292 rows)
+Model ID              : meta-llama/Llama-3.1-8B-Instruct (4-bit NF4)
+Inference Time        : 2.54 minutes
+Overall Accuracy      : 54.79% (160/292)
+Macro F1-Score        : 0.5540
+Weighted F1-Score     : 0.5540
+Cohen's Kappa         : 0.3973
+----------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+     SUPPORT     0.6029    0.5616    0.5816        73
+        DENY     0.7027    0.3562    0.4727        73
+       QUERY     0.8200    0.5616    0.6667        73
+     COMMENT     0.3796    0.7123    0.4952        73
+
+    accuracy                         0.5479       292
+   macro avg     0.6263    0.5479    0.5540       292
+weighted avg     0.6263    0.5479    0.5540       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = LLAMA 3.1 PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            41          6           2            24
+True_DENY                7         26           4            36
+True_QUERY               6          1          41            25
+True_COMMENT            14          4           3            52
+
+============================================================================
+Predictions CSV saved : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama31_zeroshot_predictions.csv
+Report TXT saved      : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama31_zeroshot_report.txt

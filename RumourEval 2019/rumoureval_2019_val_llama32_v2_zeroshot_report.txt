@@ -1,0 +1,61 @@
+====================================================================================
+   RUMOUREVAL 2019 VALIDATION: LLAMA-3.2-11B-VISION-INSTRUCT (PROMPT VERSION 2)
+====================================================================================
+Dataset File          : rumoureval_2019_validation_balanced.csv (292 rows)
+Model ID              : meta-llama/Llama-3.2-11B-Vision-Instruct (4-bit NF4)
+Prompt Version        : v2
+Inference Time        : 5.64 minutes
+Overall Accuracy      : 55.82% (163/292)
+Total Errors          : 129 / 292
+Macro F1-Score        : 0.5210
+Weighted F1-Score     : 0.5210
+Cohen's Kappa         : 0.4110
+------------------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT (VERSION 2)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.5556    0.5479    0.5517        73
+        DENY     0.5143    0.7397    0.6067        73
+       QUERY     0.6042    0.7945    0.6864        73
+     COMMENT     0.5789    0.1507    0.2391        73
+
+    accuracy                         0.5582       292
+   macro avg     0.5632    0.5582    0.5210       292
+weighted avg     0.5632    0.5582    0.5210       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = LLAMA 3.2 V2 PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            40         23           7             3
+True_DENY                9         54          10             0
+True_QUERY               5          5          58             5
+True_COMMENT            18         23          21            11
+
+[3] PROMPT OPTIMIZATION BENCHMARK (VERSION 1 vs. VERSION 2)
+              Prompt Version  Accuracy (%) Correct/Total  Macro F1  Kappa  SUPPORT F1  DENY F1  QUERY F1  COMMENT F1
+        Version 1 (Baseline)         54.11       158/292    0.5452 0.3881      0.5986   0.4505    0.6316      0.5000
+Version 2 (Linguistic Rules)         55.82       163/292    0.5210 0.4110      0.5517   0.6067    0.6864      0.2391
+          Net Gain (V2 - V1)          1.71            +5   -0.0242 0.0228     -0.0469   0.1563    0.0548     -0.2609
+
+
+[4] VERSION 2 ERROR BREAKDOWN BY CONFUSION PAIR (SORTED BY FREQUENCY)
+ group_rank                   error_pair stance_label llama32_v2_prediction  Error_Count  Serial_Start  Serial_End  Share_of_Errors (%)
+          1    True_COMMENT -> Pred_DENY      COMMENT                  DENY           23             1          23                17.83
+          2    True_SUPPORT -> Pred_DENY      SUPPORT                  DENY           23            24          46                17.83
+          3   True_COMMENT -> Pred_QUERY      COMMENT                 QUERY           21            47          67                16.28
+          4 True_COMMENT -> Pred_SUPPORT      COMMENT               SUPPORT           18            68          85                13.95
+          5      True_DENY -> Pred_QUERY         DENY                 QUERY           10            86          95                 7.75
+          6    True_DENY -> Pred_SUPPORT         DENY               SUPPORT            9            96         104                 6.98
+          7   True_SUPPORT -> Pred_QUERY      SUPPORT                 QUERY            7           105         111                 5.43
+          8   True_QUERY -> Pred_COMMENT        QUERY               COMMENT            5           112         116                 3.88
+          9      True_QUERY -> Pred_DENY        QUERY                  DENY            5           117         121                 3.88
+         10   True_QUERY -> Pred_SUPPORT        QUERY               SUPPORT            5           122         126                 3.88
+         11 True_SUPPORT -> Pred_COMMENT      SUPPORT               COMMENT            3           127         129                 2.33
+
+====================================================================================
+V2 Predictions CSV    : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_zeroshot_predictions.csv
+V2 Report TXT         : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_zeroshot_report.txt
+V2 Sorted Errors CSV  : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_errors_sorted.csv
+V2 Error Log TXT      : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_llama32_v2_errors_report.txt
+====================================================================================

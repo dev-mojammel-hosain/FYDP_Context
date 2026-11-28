@@ -1,0 +1,106 @@
+============================================================================
+   RUMOUREVAL 2019 VALIDATION: ROBERTA-LARGE-MNLI (FacebookAI/roberta-large-mnli)
+============================================================================
+Execution Status  : Loaded from Drive CSV (0.0s)
+Overall Accuracy  : 31.16% (91/292)
+Macro F1-Score    : 0.2090
+Weighted F1-Score : 0.2090
+Cohen's Kappa     : 0.0822
+----------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+     SUPPORT     0.8824    0.2055    0.3333        73
+        DENY     0.5000    0.0411    0.0759        73
+       QUERY     0.2714    1.0000    0.4269        73
+     COMMENT     0.0000    0.0000    0.0000        73
+
+    accuracy                         0.3116       292
+   macro avg     0.4134    0.3116    0.2090       292
+weighted avg     0.4134    0.3116    0.2090       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            15          0          58             0
+True_DENY                0          3          70             0
+True_QUERY               0          0          73             0
+True_COMMENT             2          3          68             0
+
+Saved Clean CSV   : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_roberta_large_mnli_predictions.csv
+
+============================================================================
+   RUMOUREVAL 2019 VALIDATION: DEBERTA-V3-LARGE (MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli)
+============================================================================
+Execution Status  : Loaded from Drive CSV (0.0s)
+Overall Accuracy  : 50.00% (146/292)
+Macro F1-Score    : 0.4327
+Weighted F1-Score : 0.4327
+Cohen's Kappa     : 0.3333
+----------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+     SUPPORT     0.3947    0.8219    0.5333        73
+        DENY     0.6491    0.5068    0.5692        73
+       QUERY     0.5904    0.6712    0.6282        73
+     COMMENT     0.0000    0.0000    0.0000        73
+
+    accuracy                         0.5000       292
+   macro avg     0.4086    0.5000    0.4327       292
+weighted avg     0.4086    0.5000    0.4327       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            60          4           9             0
+True_DENY               20         37          16             0
+True_QUERY              24          0          49             0
+True_COMMENT            48         16           9             0
+
+Saved Clean CSV   : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_deberta_v3_large_predictions.csv
+
+============================================================================
+   RUMOUREVAL 2019 VALIDATION: TWITTER-ROBERTA (cardiffnlp/twitter-roberta-base-sentiment-latest)
+============================================================================
+Execution Status  : 14.7 seconds
+Overall Accuracy  : 24.66% (72/292)
+Macro F1-Score    : 0.0989
+Weighted F1-Score : 0.0989
+Cohen's Kappa     : -0.0046
+----------------------------------------------------------------------------
+
+[1] PER-CLASS CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+     SUPPORT     0.2474    0.9863    0.3956        73
+        DENY     0.0000    0.0000    0.0000        73
+       QUERY     0.0000    0.0000    0.0000        73
+     COMMENT     0.0000    0.0000    0.0000        73
+
+    accuracy                         0.2466       292
+   macro avg     0.0619    0.2466    0.0989       292
+weighted avg     0.0619    0.2466    0.0989       292
+
+
+[2] CONFUSION MATRIX (ROWS = GROUND TRUTH | COLS = PREDICTION)
+              Pred_SUPPORT  Pred_DENY  Pred_QUERY  Pred_COMMENT
+True_SUPPORT            72          0           0             1
+True_DENY               73          0           0             0
+True_QUERY              73          0           0             0
+True_COMMENT            73          0           0             0
+
+Saved Clean CSV   : /content/drive/MyDrive/FYDP Testing/RumourEval 2019/rumoureval_2019_val_twitter_roberta_predictions.csv
+
+============================================================================================
+   UNIFIED 5-MODEL LEADERBOARD: RUMOUREVAL 2019 BALANCED VALIDATION (N = 292)
+============================================================================================
+                Model  Accuracy (%)  Macro F1  Cohen Kappa  SUPPORT F1  DENY F1  QUERY F1  COMMENT F1
+Llama-3.1-8B-Instruct         54.79    0.5540       0.3973      0.5816   0.4727    0.6667      0.4952
+ Llama-3.2-11B-Vision         54.11    0.5452       0.3881      0.5986   0.4505    0.6316      0.5000
+     DeBERTa-v3-Large         50.00    0.4327       0.3333      0.5333   0.5692    0.6282      0.0000
+   RoBERTa-Large-MNLI         31.16    0.2090       0.0822      0.3333   0.0759    0.4269      0.0000
+      Twitter-RoBERTa         24.66    0.0989      -0.0046      0.3956   0.0000    0.0000      0.0000
+============================================================================================
