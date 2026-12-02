@@ -1,0 +1,72 @@
+============================================================================================
+   100 SAMPLED POSTS (~1,900 COMMENTS): QWEN3-VL-8B-INSTRUCT VS. HUMAN VALIDATED REPORT
+============================================================================================
+Qwen3-VL Source CSV            : /content/drive/MyDrive/FYDP Testing/100_sampled_posts_qwen3_vl_8b_results.csv
+Human Validated Source CSV     : /content/drive/MyDrive/FYDP Testing/100_sampled_posts_human_validated.csv
+Side-by-Side Post CSV (26 Col) : /content/drive/MyDrive/FYDP Testing/100_sampled_posts_qwen3vl_vs_human_comparison.csv
+Total Evaluated Posts          : 100
+Total Evaluated Comments       : 1900
+Valid Signal Comments (Human)  : 1843 / 1900
+Valid Signal Comments (Qwen3)  : 741 / 1900
+--------------------------------------------------------------------------------------------
+Comment-Level Accuracy         : 20.79% (395/1900)
+Comment-Level Macro F1         : 0.1949
+Comment-Level Weighted F1      : 0.2678
+Comment-Level Cohen's Kappa    : 0.0634 [Slight / Poor Agreement]
+--------------------------------------------------------------------------------------------
+
+[1] PER-CLASS STANCE CLASSIFICATION REPORT (HUMAN GROUND TRUTH VS. QWEN3-VL-8B-INSTRUCT)
+              precision    recall  f1-score   support
+
+     SUPPORT     0.7176    0.2534    0.3745       963
+        DENY     0.4309    0.1006    0.1632       775
+       QUERY     0.1227    0.2571    0.1662       105
+         OOC     0.0397    0.8070    0.0757        57
+
+    accuracy                         0.2079      1900
+   macro avg     0.3278    0.3545    0.1949      1900
+weighted avg     0.5475    0.2079    0.2678      1900
+
+
+[2] COMMENT-LEVEL CONFUSION MATRIX (ROWS = HUMAN | COLS = QWEN3-VL-8B-INSTRUCT)
+               Qwen3VL_SUPPORT  Qwen3VL_DENY  Qwen3VL_QUERY  Qwen3VL_OOC
+Human_SUPPORT              244            90            120          509
+Human_DENY                  83            78             73          541
+Human_QUERY                  8             7             27           63
+Human_OOC                    5             6              0           46
+
+
+[3] VERACITY-STRATIFIED COMMENT PERFORMANCE (FAKE VS. REAL POSTS)
+Veracity  Posts  Comments  Accuracy (%)  Macro F1  Weighted F1  Cohen Kappa
+    Fake     50       995         11.46    0.1288       0.1655       0.0106
+    Real     50       905         31.05    0.2576       0.3672       0.1083
+
+
+[4] POST-LEVEL MEDIA TRIAL DETECTION AGREEMENT (100 POSTS)
+All 100 Posts Media Trial Agreement  : 84.00% (84/100) | Kappa: 0.3548
+Fake-Only (50 Posts) Agreement    : 68.00% (34/50) | Kappa: 0.2593
+Fake-Only Media Trial Confusion      : TP=6 | FP=2 | FN=14 | TN=28
+Fake-Only Media Trial Precision/Rec  : Precision=75.00% | Recall=30.00% | F1=42.86%
+
+
+[5] POST-LEVEL SIX DIAGNOSTIC OUTCOMES COMPARISON (100 POSTS)
+Exact 6-Class Diagnostic Agreement   : 56.00% (56/100) | Kappa: 0.4358
+Diagnostic Outcome (6 Possibilities)  Human Posts  Qwen3-VL Posts  Exact Match Delta (Qwen3-VL - Human)
+               Potential Media Trial           20               8            6                      -12
+Collectively Rejected Misinformation           27              30           19                       +3
+     Inconclusive Media Trial Status            3              12            1                       +9
+     Authenticity-Aligned Acceptance           38              28           25                      -10
+         Authentic Content Rejection            9              11            4                       +2
+              Collective Uncertainty            3              11            1                       +8
+
+
+[6] POST-LEVEL VECTOR, SIGNAL & CROWD ESTIMATION FIDELITY (MEAN ABSOLUTE ERROR)
+MAE - Support %                      : 29.22 percentage points
+MAE - Deny %                         : 31.48 percentage points
+MAE - Query %                        : 24.97 percentage points
+Mean 3D Stance Total Variation (TV)  : 0.4283 (0 = identical distribution, 1 = disjoint)
+MAE - OOC Count                      : 11.02 comments/post
+MAE - Valid Signal Count             : 11.02 comments/post
+MAE - Estimated Fooled Crowd         : 3.33
+
+============================================================================================
